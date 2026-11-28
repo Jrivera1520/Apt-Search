@@ -28,9 +28,6 @@
 - 57 Dorado Ter, "Unit Downstairs," 94112 (West of Twin Peaks/Mount Davidson Manor) | insufficient-data — conflicting bed-count descriptions across sources (one says 1bd/1ba independent unit, another says 3bd/1ba master+2 rooms shared bath) and conflicting price ($3,500 vs $3,950); could not resolve to a single confident figure. Same street as tracked 59 Dorado Terrace (active) and rejected 41 Dorado Terrace (over-budget) | $3,500-$3,950 (unresolved) | 2026-09-23
 - Silver Terrace "3bd/1ba upstairs unit of SFH near Silver Terrace Playground and San Bruno Ave" | insufficient-data — no street address recoverable | unknown | 2026-09-23
 - "Sunny Noe 3-BR Sublet," Noe Valley (CL sublets & temporary category, not apa/hhh) | out-of-scope, short-term-adjacent — this is a sublet, not a standard whole-unit lease; falls outside the CL apa/hhh source pool and carries the same temporary character CLAUDE.md's weekly/nightly auto-reject rule is wary of, even though not an explicit weekly/nightly quote; no street address recoverable either; price disagreement $4,190 vs $4,600 across two snippets, unresolved | $4,190-$4,600 | 2026-09-24
-- 3165 Mission St #302, 94110 (Bernal Heights/Mission border, Atlas Property Group) | over-budget/price-conflicted — $4,495 (Apartments.com) vs $5,995 (Rentler), both over ceiling either way; also carries a "Room for Rent" tag, moot since over-budget | $4,495-$5,995 | 2026-09-28
-- 405 22nd Ave, 94121 (Outer Richmond) | over-budget | $4,695 | 2026-09-28
-- Unnamed Inner Richmond 3BR/2BA remodeled apartment, in-unit laundry, shared yard (no address recoverable) | over-budget | $4,799 | 2026-09-28
 - 72 Vernon St, San Francisco (Merced Heights) | over-budget | $5,250 | 2026-09-29
 - 66 Delano Ave, San Francisco (Mission Terrace/Glen Park area) | over-budget | $7,800 | 2026-09-29
 - 1431 Quesada Ave, 94124 (Bayview) | presumed hijacked/bed-count mismatch, STICKY — property actively FOR SALE ($895,000 MLS, 2bd/1.5ba per county record, listed by Compass agents Trudi Michael/D Paul Brown); a rental ad for "the same address" at $3,875 describes conflicting configurations across sources (3bd/2ba/2,407sqft vs 3bd/1ba condo) that don't match the real record or each other, and contact resolves only to the sale-listing agents, not a rental PM — classic hijack-pattern profile | $3,875 (rental ad) vs $895,000 (real sale) | 2026-09-30
@@ -521,3 +518,9 @@
 
 ## Watch (added 2026-11-27)
 - Saint Charles Ave (no street number), 94132 (Ingleside Heights) | insufficient-data — $3,950, 3bd/2ba per a Hotpads snippet, ~$297 below Hotpads' own cited Ingleside Heights 3BR market rate; no street number recoverable despite repeated searches (219 St Charles Ave at $5,000 and 190 St Charles Ave, a 1ba in-law unit at $2,350, are confirmed different addresses, not this listing) | $3,950 (unconfirmed address) | 2026-11-27
+
+## Pruned (60-day, over-budget, 2026-11-28)
+- Removed 3 entries dated 2026-09-28 (3165 Mission St #302 $4,495-$5,995; 405 22nd Ave $4,695; unnamed Inner Richmond 3BR/2BA $4,799), all plain over-budget verdicts, now 61 days old and past the 60-day retention window. No 2026-09-29-dated plain over-budget entries exist in the main Rejected section to carry forward.
+
+## Watch (added 2026-11-28)
+- 341 W Portal Ave, 94127 (West Portal) | insufficient-data — Apartments.com shows $4,200 base rent but "Check Back Soon for Upcoming Availability" and no bedroom count isolated; nearby 335/337 W Portal Ave are confirmed 2BR at this price point, so this may not even be a 3BR — needs a bed-count confirmation before it could be evaluated | $4,200 (bed count unconfirmed) | 2026-11-28
