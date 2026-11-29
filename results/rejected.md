@@ -28,8 +28,6 @@
 - 57 Dorado Ter, "Unit Downstairs," 94112 (West of Twin Peaks/Mount Davidson Manor) | insufficient-data — conflicting bed-count descriptions across sources (one says 1bd/1ba independent unit, another says 3bd/1ba master+2 rooms shared bath) and conflicting price ($3,500 vs $3,950); could not resolve to a single confident figure. Same street as tracked 59 Dorado Terrace (active) and rejected 41 Dorado Terrace (over-budget) | $3,500-$3,950 (unresolved) | 2026-09-23
 - Silver Terrace "3bd/1ba upstairs unit of SFH near Silver Terrace Playground and San Bruno Ave" | insufficient-data — no street address recoverable | unknown | 2026-09-23
 - "Sunny Noe 3-BR Sublet," Noe Valley (CL sublets & temporary category, not apa/hhh) | out-of-scope, short-term-adjacent — this is a sublet, not a standard whole-unit lease; falls outside the CL apa/hhh source pool and carries the same temporary character CLAUDE.md's weekly/nightly auto-reject rule is wary of, even though not an explicit weekly/nightly quote; no street address recoverable either; price disagreement $4,190 vs $4,600 across two snippets, unresolved | $4,190-$4,600 | 2026-09-24
-- 72 Vernon St, San Francisco (Merced Heights) | over-budget | $5,250 | 2026-09-29
-- 66 Delano Ave, San Francisco (Mission Terrace/Glen Park area) | over-budget | $7,800 | 2026-09-29
 - 1431 Quesada Ave, 94124 (Bayview) | presumed hijacked/bed-count mismatch, STICKY — property actively FOR SALE ($895,000 MLS, 2bd/1.5ba per county record, listed by Compass agents Trudi Michael/D Paul Brown); a rental ad for "the same address" at $3,875 describes conflicting configurations across sources (3bd/2ba/2,407sqft vs 3bd/1ba condo) that don't match the real record or each other, and contact resolves only to the sale-listing agents, not a rental PM — classic hijack-pattern profile | $3,875 (rental ad) vs $895,000 (real sale) | 2026-09-30
 - 2936 Cesar Chavez St, 94110 (Mission/Noe Valley border) | insufficient-data/misattribution — search snippets quoted a "3bd/1ba, $4,000" rental, but the actual property is a triplex FOR SALE at $1,795,000 configured 2bd+2bd+1bd; no unit matches the claimed 3bd/1ba rental — same search-summary-misattribution pattern as 3386 Market St / 1249 Kearny St | $4,000 (unconfirmed, likely misattributed) | 2026-09-30
 - Lantern Lofts, 1168 Folsom St, 94103 (SOMA) | below-market, no stated reason — $3,900 is ~48% below the SOMA 3BR median ($7,495, Zumper), exceeds the 25%-below exclusion threshold with no explanation given (not deed-restricted/affordable); 2-platform corroborated (Redfin + marketapts.com), hijack-clean, but fails price sanity outright | $3,900 | 2026-10-01
@@ -524,3 +522,12 @@
 
 ## Watch (added 2026-11-28)
 - 341 W Portal Ave, 94127 (West Portal) | insufficient-data — Apartments.com shows $4,200 base rent but "Check Back Soon for Upcoming Availability" and no bedroom count isolated; nearby 335/337 W Portal Ave are confirmed 2BR at this price point, so this may not even be a 3BR — needs a bed-count confirmation before it could be evaluated | $4,200 (bed count unconfirmed) | 2026-11-28
+
+## Pruned (60-day, over-budget, 2026-11-29)
+- Removed 2 entries dated 2026-09-29 (72 Vernon St, Merced Heights $5,250; 66 Delano Ave, Mission Terrace/Glen Park $7,800), both plain over-budget verdicts, now 61 days old and past the 60-day retention window. The 2026-09-30-dated entry (2936 Cesar Chavez St, misattribution verdict, not plain over-budget) is not eligible for pruning either way and was left in place.
+
+## Rejected (added 2026-11-29)
+- 163 Rae Ave, 94112 (Ingleside) | over-budget — re-surfaced after being pruned at 60 days on 2026-09-22; now corroborated at $4,600 (2× Apartments.com), range $3,600-$4,950 across sources, discrediting a single-source $3,395 Redfin low outlier per the price-disagreement rule | $4,600 | 2026-11-29
+
+## Watch (added 2026-11-29)
+- 3050 California St, 94115 (Pacific Heights) | insufficient-data — single Apartments.com page shows $3,095 with no bedroom count isolated and "Check Back Soon for Upcoming Availability"; cannot confirm as a 3BR unit | $3,095 (unconfirmed bed count) | 2026-11-29
