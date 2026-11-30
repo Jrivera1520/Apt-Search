@@ -32,20 +32,6 @@
 - 2936 Cesar Chavez St, 94110 (Mission/Noe Valley border) | insufficient-data/misattribution — search snippets quoted a "3bd/1ba, $4,000" rental, but the actual property is a triplex FOR SALE at $1,795,000 configured 2bd+2bd+1bd; no unit matches the claimed 3bd/1ba rental — same search-summary-misattribution pattern as 3386 Market St / 1249 Kearny St | $4,000 (unconfirmed, likely misattributed) | 2026-09-30
 - Lantern Lofts, 1168 Folsom St, 94103 (SOMA) | below-market, no stated reason — $3,900 is ~48% below the SOMA 3BR median ($7,495, Zumper), exceeds the 25%-below exclusion threshold with no explanation given (not deed-restricted/affordable); 2-platform corroborated (Redfin + marketapts.com), hijack-clean, but fails price sanity outright | $3,900 | 2026-10-01
 - Glasdore Lofts, 30 Dore St, 94103 (SOMA) | below-market, no stated reason — $4,100 is ~45% below the SOMA 3BR median ($7,495), exceeds the 25%-below exclusion threshold with no explanation given; same leasing office as Lantern Lofts above (likely sister property); 2-platform corroborated, hijack-clean, but fails price sanity outright | $4,100 | 2026-10-01
-- 2062 22nd Ave, 94116 (Outer Sunset) | over-budget | $4,500 | 2026-10-02
-- 1910 32nd Ave, 94116 (Sunset) | over-budget | $4,400 | 2026-10-02
-- 2518 30th Ave, 94116 (Parkside) | over-budget | $5,950 | 2026-10-02
-- 60 Bessie St, 94110 (Bernal Heights) | over-budget | $7,795+ | 2026-10-02
-- 262 Rutledge St, 94110 (Bernal Heights) | over-budget | $11,000 | 2026-10-02
-- 49 Cortland Ave, 94110 (Bernal Heights) | over-budget | $8,250 | 2026-10-02
-- 17 Kronquist Court, 94114 (Noe Valley) | over-budget | $8,500 | 2026-10-02
-- 2031 Castro St, 94114 (Castro/Noe border) | over-budget | $6,995 | 2026-10-02
-- Unnamed Victorian flat, Castro/Upper Market | over-budget, no address recoverable | $9,000 | 2026-10-02
-- 339 Texas St, 94107 (Potrero Hill) | over-budget | $9,995 | 2026-10-02
-- Delphine on Diamond, 5285 Diamond Heights Blvd, 94131 | over-budget | $5,345 | 2026-10-02
-- 41 Dellbrook Ave, 94131 (West of Twin Peaks) | over-budget | $7,850 | 2026-10-02
-- 518 Staples Ave, 94112 (Westwood Park) | over-budget — matches rotation.md's Progressive PM listing | $7,500 | 2026-10-02
-- 1 Marview Way, 94131 (West of Twin Peaks) | over-budget + wrong bed count (4BR) | $14,000 | 2026-10-02
 - 1035 Noe St, 94114 (Noe Valley) | over-budget + short-term-adjacent — furnished, 1-12 month flexible terms | $5,500 | 2026-10-02
 - "Spacious & Sunny 3 bed/2b modern Flat," Mission District | over-budget + presumed short-term/vacation-rental — listed on trip.com/Expedia/Travelocity hotel-booking sites | $4,500 | 2026-10-02
 - 5800 3rd St #1119 / #1418, 94124 (Hunters Point/Bayview) | over-budget | $4,725-$5,200 | 2026-10-05
@@ -531,3 +517,9 @@
 
 ## Watch (added 2026-11-29)
 - 3050 California St, 94115 (Pacific Heights) | insufficient-data — single Apartments.com page shows $3,095 with no bedroom count isolated and "Check Back Soon for Upcoming Availability"; cannot confirm as a 3BR unit | $3,095 (unconfirmed bed count) | 2026-11-29
+
+## Pruned (60-day, over-budget, 2026-11-30)
+- Removed 14 entries dated 2026-10-02, all plain over-budget verdicts (2062 22nd Ave $4,500; 1910 32nd Ave $4,400; 2518 30th Ave $5,950; 60 Bessie St $7,795+; 262 Rutledge St $11,000; 49 Cortland Ave $8,250; 17 Kronquist Court $8,500; 2031 Castro St $6,995; unnamed Castro/Upper Market Victorian $9,000; 339 Texas St $9,995; Delphine on Diamond $5,345; 41 Dellbrook Ave $7,850; 518 Staples Ave $7,500; 1 Marview Way $14,000 — wrong-bed-count noted but over-budget was the controlling verdict), now 59-60 days old and past the 60-day retention window. The same-day 1035 Noe St entry carries an additional short-term-adjacent sticky verdict and was left in place; the 2026-10-01-dated below-market entries (Lantern Lofts, Glasdore Lofts) and insufficient-data/misattribution entries are not plain over-budget and were left in place per the pruning rule.
+
+## Watch (added 2026-11-30)
+- 206 Silliman St, 94112 (Excelsior) | insufficient-data — $3,850 (Apartments.com), no bedroom count isolated in this pass; distinct street number from the already-rejected 332 Silliman St (bed-count mismatch, not this address) — needs a bed-count confirmation before evaluation | $3,850 (bed count unconfirmed) | 2026-11-30
