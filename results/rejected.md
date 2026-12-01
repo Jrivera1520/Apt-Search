@@ -523,3 +523,7 @@
 
 ## Watch (added 2026-11-30)
 - 206 Silliman St, 94112 (Excelsior) | insufficient-data — $3,850 (Apartments.com), no bedroom count isolated in this pass; distinct street number from the already-rejected 332 Silliman St (bed-count mismatch, not this address) — needs a bed-count confirmation before evaluation | $3,850 (bed count unconfirmed) | 2026-11-30
+
+## Rejected (added 2026-12-01)
+- 4042 22nd St, 94114 (Noe Valley/Mission border) | not-a-3BR-match/likely misattribution — aggregator shows only studio/1BR units ($2,000-$2,300) at this address plus one unexplained $3,764 figure with no bed count stated; same search-summary-misattribution pattern as 3386 Market St/1249 Kearny St — no real 3BR found at this address | $3,764 (unconfirmed, likely misattributed) | 2026-12-01
+- 1540 Howard St, 94103 (SOMA) | below-market, no stated reason, STICKY (near-duplicate of the already-rejected 1538 Howard St) — identical price/beds/baths/terms ($3,500/3bd/1ba, Apartments.com) one house number off from 1538 Howard St, already rejected 2026-10-29 for the same below-market-no-reason verdict; treat as the same listing/building, same verdict applies | $3,500 | 2026-12-01
