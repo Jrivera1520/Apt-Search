@@ -154,29 +154,8 @@
 - 2010A Lombard St, 94123 (Marina) | insufficient-data — only found framed as "58% less than Marina 3BR average ($9,500 median)," no actual dollar figure recoverable | unknown (implied below-market) | 2026-10-02
 - 1240 Sanchez Street, 94114 (Noe Valley) | insufficient-data — 3BR, hardwood, laundry, private deck, no price recoverable | unknown | 2026-10-02
 - Unnamed Inner Sunset "new building 3BR/2BA, in-unit W/D, steps from Golden Gate Park" | insufficient-data — no address or price recoverable | unknown | 2026-10-02
-- 778 & 780 30th Ave, Central Richmond, 94121 | over-budget (twin listings, same agent) | $4,790 each | 2026-10-03
-- 2643 42nd Ave, Outer Sunset | over-budget | $4,645 | 2026-10-03
-- 1254 25th Ave, Sunset | over-budget | $4,650 | 2026-10-03
-- 1367 38th Ave, Outer Sunset | wrong-bed-count (4BR not 3BR) + over-budget | $4,295 | 2026-10-03
-- 901 Rivera St, Central Sunset | over-budget | $4,500 | 2026-10-03
 - 1339 23rd Ave, Sunset | over-budget | $5,200 | 2026-10-20
 - 15 Garfield St, Ingleside Heights | over-budget + wrong-bed-count (4BR not 3BR) | $4,800 | 2026-10-20
-- 2358 14th Ave, West Portal | over-budget | $7,250 | 2026-10-03
-- 185 Eucalyptus Dr, West Portal | over-budget | $6,400 | 2026-10-03
-- 174 Granville Way, West Portal/Laguna Honda | wrong-bed-count (4BR) + over-budget | $6,895 | 2026-10-03
-- 512 Arballo Dr (Arballo Collection), Stonestown, 94132 | over-budget | $6,889-$7,539 | 2026-10-03
-- 3050 25th Ave, Lakeshore | over-budget | $7,500 | 2026-10-03
-- 329 Grafton Ave, Lakeshore/Ingleside, 94112 | over-budget | $5,500 | 2026-10-03
-- 178 Montana St, Lakeshore | over-budget | $5,150-$5,495 | 2026-10-03
-- 126 Shields St, Merced Heights | over-budget | $5,000 | 2026-10-03
-- 279 Ramsell St, Merced Heights | over-budget | $5,495 | 2026-10-03
-- 3301 Mission St #301, Mission | over-budget | $5,800 | 2026-10-03
-- 540 Griffith St, Hunters Point/Bayview, 94124 | over-budget | $6,500 | 2026-10-03
-- 1670 Kirkwood Ave Unit B, Bayview | over-budget | $4,395 | 2026-10-03
-- 351 Winding Way, Crocker Amazon/Excelsior, 94112 | over-budget | $4,500 | 2026-10-03
-- 352 Stoneridge Lane | over-budget | $4,995 | 2026-10-03
-- 767 Portola Street, 94129 (Presidio, not Portola neighborhood) | over-budget | $7,850 | 2026-10-03
-- 651 University St, Portola | over-budget | $5,995 | 2026-10-03
 
 ## Watch (re-check price/status each run; promote if it enters range)
 - 200 Willard St N, Lone Mountain | insufficient-data/likely-stale — a Time Out "best affordable" roundup quoted $3,960, but the article's year is not shown and comparable Lone Mountain 3BRs run $4,495-$5,299 per other sources; too likely stale to adopt without a dated corroborating source | $3,960 (unconfirmed, likely stale) | 2026-10-28
@@ -191,9 +170,6 @@
 - 87 Maddux Ave, Bayview | insufficient-data — does not appear to exist as a real listing; only neighboring 107/135/2 Maddux Ave surfaced on a direct search; likely an aggregator-summary artifact — do not add unless a real listing with this exact address surfaces | unknown | 2026-11-15
 - 719 Anderson St, San Francisco (Geebo) | insufficient-data — bed count/price not isolated this pass; watch for a fuller listing | unknown | 2026-11-15
 - 5840 Mission St | insufficient-data/stale — stale 2023 snapshot, no current confirmation; watch only if it resurfaces fresh | $3,700 (stale) | 2026-11-15
-- 1301 Indiana St Unit 405, Dogpatch | over-budget | $5,800 | 2026-10-03
-- 696 De Haro St #1611, Dogpatch | over-budget | $7,040 | 2026-10-03
-- 1021 Lincoln Way, Inner Sunset | over-budget | $4,800 | 2026-10-03
 - 862 Pacheco St, Golden Gate Heights | over-budget + short-term-flavored (lease only through 3/1/27) | $11,999 | 2026-10-03
 - 2410 33rd Ave #302, 94116 (Parkside) | over-budget | $6,495 | 2026-10-04
 - 4024 Lawton Street, 94122 (Outer Sunset) | over-budget | $6,950 | 2026-10-04
@@ -204,13 +180,6 @@
 ## Rejected (added 2026-11-16)
 - 29 Auburn St, 94133 (Nob Hill/Chinatown border) | over-budget — resolves the 2026-10-12/2026-10-27 insufficient-data watch item; now found at $4,995/3bd-1ba via a Redfin aggregator | $4,995 | 2026-11-16
 - 1866 36th Avenue, 94122 (Outer Sunset) | over-budget | $6,950 | 2026-10-04
-- 2430 33rd Ave, Parkside | over-budget | $4,600 | 2026-10-03
-- 2186 12th Ave, Golden Gate Heights | over-budget | $7,050 | 2026-10-03
-- Unnamed Golden Gate Heights 3bd/2.5ba (no address recoverable) | over-budget | $7,995 | 2026-10-03
-- "Lone Mountain" 3BR near USF Law | wrong-bed-count (actually 2BR + bonus room per listing's own text) + over-budget | $4,495 | 2026-10-03
-- 18 Colonial Way, Mission Terrace, 94112 | over-budget | $4,690 | 2026-10-03
-- 1874 Donner Ave Unit B, Portola/Silver Terrace, 94134 | over-budget | $4,900 | 2026-10-03
-- Unnamed Silver Terrace SFH (no address recoverable) | over-budget | $5,700+ | 2026-10-03
 - 151 Friedell St Unit 103, Hunters Point Block 52/54, 94124 | out-of-scope — DAHLIA income-restricted affordable-housing unit, not an open-market rental | $1,674 (not comparable) | 2026-10-03
 - 646 Natoma St, 94103 (SOMA) | note update to the existing 2026-09-03 over-budget reject ($4,350-$4,450): a conflicting $3,395 single-source figure surfaced 2026-10-03 (aptsearch.northeastern.edu, no 2nd-platform corroboration) — discredited per the price-disagreement rule, NOT adopted; original over-budget verdict stands; 10-08: the same low figure resurfaced again framed as "2-source" ($3,395-$3,995 spread) but the source could not be clearly distinguished from the already-discredited single-source figure — original $4,350-$4,450 governing verdict stands, not re-litigated | $3,395 (discredited single-source) vs $4,350-$4,450 (governing) | 2026-10-08
 - 1506 Leavenworth St, 94109 (Nob Hill) | below-market, no stated reason that can be externally verified — $4,099 is ~53% below Zumper's quoted Nob Hill 3BR average, far exceeding the 25%-below exclusion threshold; listing's own "rent-controlled" framing is a self-reported claim, not an externally verifiable fact (a listing's statements about itself are never a legitimacy positive per CLAUDE.md), and SF's vacancy-decontrol rules mean a fresh tenancy would not typically be priced this far below market on rent-control grounds alone; 2-platform corroborated (Zumper + Rentable) and manager "Progressive Property Group, Inc." named but unverified as managing this specific building — price-sanity fails outright regardless of corroboration | $4,099 | 2026-10-08
@@ -527,3 +496,15 @@
 ## Rejected (added 2026-12-01)
 - 4042 22nd St, 94114 (Noe Valley/Mission border) | not-a-3BR-match/likely misattribution — aggregator shows only studio/1BR units ($2,000-$2,300) at this address plus one unexplained $3,764 figure with no bed count stated; same search-summary-misattribution pattern as 3386 Market St/1249 Kearny St — no real 3BR found at this address | $3,764 (unconfirmed, likely misattributed) | 2026-12-01
 - 1540 Howard St, 94103 (SOMA) | below-market, no stated reason, STICKY (near-duplicate of the already-rejected 1538 Howard St) — identical price/beds/baths/terms ($3,500/3bd/1ba, Apartments.com) one house number off from 1538 Howard St, already rejected 2026-10-29 for the same below-market-no-reason verdict; treat as the same listing/building, same verdict applies | $3,500 | 2026-12-01
+
+## Rejected (added 2026-12-02)
+- 1010 Washington St, 94108 (Nob Hill/Chinatown) | over-budget — two sources disagree ($4,495 ShowMojo/Diggz vs $5,000 Rentler/Diggz, both dated 2024-2025 and possibly stale), but even the low figure exceeds the ceiling | $4,495-$5,000 | 2026-12-02
+
+## Watch (added 2026-12-02)
+- 821 Cole St, 94117 (Cole Valley) | insufficient-data — $3,995, 3bd/1ba condo (Apartments.com only, no 2nd platform corroboration, no named landlord/PM found); page flagged "no upcoming availability" (possibly stale) | $3,995 (single-source) | 2026-12-02
+- 1255 16th Ave, Unit 3, 94122 (Inner Sunset) | insufficient-data/bed-count-unconfirmed — $3,380 total monthly price (Apartments.com), bedroom count not stated in the listing; page shows "Check Back Soon for Upcoming Availability" — do not adopt as a 3BR until bed count is confirmed | $3,380 (unconfirmed bed count/availability) | 2026-12-02
+- 154 Thrift St, 94112 (Oceanview) | insufficient-data/likely-stale — $3,800 total monthly price, 3bd/1ba house w/ washer-dryer + home office (Apartments.com only, no 2nd platform corroboration, no named landlord/PM found); page shows "Check Back Soon for Upcoming Availability" — not currently available | $3,800 (unconfirmed availability) | 2026-12-02
+- 1038 Clay St, Lower Nob Hill, 94108 | update to the 2026-10-31 watch item — the tracked Avail.com listing now explicitly shows "Date Available: Not Available" (negative signal, still single-source, still at the $4,300 ceiling); do not adopt | $4,300 (single-source, now marked unavailable) | 2026-10-31
+
+## Pruned (60-day, over-budget, 2026-12-02)
+- Removed 31 entries dated 2026-10-03, all plain over-budget (or wrong-bed-count-with-over-budget-controlling) verdicts, now 60 days old and past the retention window: 778 & 780 30th Ave ($4,790 each); 2643 42nd Ave ($4,645); 1254 25th Ave ($4,650); 1367 38th Ave ($4,295, wrong-bed-count); 901 Rivera St ($4,500); 2358 14th Ave ($7,250); 185 Eucalyptus Dr ($6,400); 174 Granville Way ($6,895, wrong-bed-count); 512 Arballo Dr ($6,889-$7,539); 3050 25th Ave ($7,500); 329 Grafton Ave ($5,500); 178 Montana St ($5,150-$5,495); 126 Shields St ($5,000); 279 Ramsell St ($5,495); 3301 Mission St #301 ($5,800); 540 Griffith St ($6,500); 1670 Kirkwood Ave Unit B ($4,395); 351 Winding Way ($4,500); 352 Stoneridge Lane ($4,995); 767 Portola Street ($7,850); 651 University St ($5,995); 1301 Indiana St Unit 405 ($5,800); 696 De Haro St #1611 ($7,040); 1021 Lincoln Way ($4,800); 2430 33rd Ave ($4,600); 2186 12th Ave ($7,050); unnamed Golden Gate Heights 3bd/2.5ba ($7,995); "Lone Mountain" near USF Law ($4,495, wrong-bed-count); 18 Colonial Way ($4,690); 1874 Donner Ave Unit B ($4,900); unnamed Silver Terrace SFH ($5,700+). Two same-day entries were left in place per the sticky/out-of-scope exception used elsewhere in this ledger: 862 Pacheco St (over-budget + short-term-flavored lease) and 151 Friedell St Unit 103 (DAHLIA affordable-housing unit, out-of-scope rather than a plain over-budget verdict).
