@@ -171,11 +171,9 @@
 - 719 Anderson St, San Francisco (Geebo) | insufficient-data — bed count/price not isolated this pass; watch for a fuller listing | unknown | 2026-11-15
 - 5840 Mission St | insufficient-data/stale — stale 2023 snapshot, no current confirmation; watch only if it resurfaces fresh | $3,700 (stale) | 2026-11-15
 - 862 Pacheco St, Golden Gate Heights | over-budget + short-term-flavored (lease only through 3/1/27) | $11,999 | 2026-10-03
-- 2410 33rd Ave #302, 94116 (Parkside) | over-budget | $6,495 | 2026-10-04
-- 4024 Lawton Street, 94122 (Outer Sunset) | over-budget | $6,950 | 2026-10-04
-- 1914 Judah St #2, 94122 (Outer Sunset) | over-budget | $5,000 | 2026-10-04
-- 2167 40th Ave, 94116 (Outer Sunset) | over-budget | $6,995 | 2026-10-04
-- 1293 34th Ave, 94122 (Outer Sunset) | over-budget | $5,600 | 2026-10-04
+
+## Pruned (60-day, over-budget, 2026-12-03)
+- Removed 5 entries dated 2026-10-04, all plain over-budget verdicts, now 60 days old and past the retention window: 2410 33rd Ave #302 ($6,495); 4024 Lawton Street ($6,950); 1914 Judah St #2 ($5,000); 2167 40th Ave ($6,995); 1293 34th Ave ($5,600). The same-day 736 Silver Ave entry (misattribution verdict, not plain over-budget) was left in place per the pruning rule.
 
 ## Rejected (added 2026-11-16)
 - 29 Auburn St, 94133 (Nob Hill/Chinatown border) | over-budget — resolves the 2026-10-12/2026-10-27 insufficient-data watch item; now found at $4,995/3bd-1ba via a Redfin aggregator | $4,995 | 2026-11-16
