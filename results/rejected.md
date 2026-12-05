@@ -43,9 +43,6 @@
 - 1046 Rhode Island St, Potrero Hill | not-whole-unit (room-share), STICKY | — | 2026-10-07
 - 2125 Bryant St, Mission | over-budget | $10,995 | 2026-10-07
 - 2824 Folsom St, Mission | over-budget | $7,500 | 2026-10-07
-- 103 Stoneridge Ln, Crocker Amazon, 94112 | over-budget — adjacent/possibly-same street as the already-rejected 352 Stoneridge Lane ($4,995, 10-03), different unit number and price, logged separately | $4,900+fees | 2026-10-06
-- 5032 Anza St, 94121 (Outer Richmond) | over-budget | $5,500 | 2026-10-06
-- 8100 Oceanview Ter #104, 94112 (Oceanview) | over-budget | $4,995 | 2026-10-06
 - 4303 24th St, Noe Valley | over-budget | $5,950 | 2026-10-17
 - 642 Mississippi St, Potrero Hill | over-budget | $12,850 | 2026-10-17
 - 2290 3rd St, Potrero Hill/Dogpatch border | over-budget | $6,000 | 2026-10-17
@@ -511,3 +508,14 @@
 
 ## Pruned (60-day, over-budget, 2026-12-02)
 - Removed 31 entries dated 2026-10-03, all plain over-budget (or wrong-bed-count-with-over-budget-controlling) verdicts, now 60 days old and past the retention window: 778 & 780 30th Ave ($4,790 each); 2643 42nd Ave ($4,645); 1254 25th Ave ($4,650); 1367 38th Ave ($4,295, wrong-bed-count); 901 Rivera St ($4,500); 2358 14th Ave ($7,250); 185 Eucalyptus Dr ($6,400); 174 Granville Way ($6,895, wrong-bed-count); 512 Arballo Dr ($6,889-$7,539); 3050 25th Ave ($7,500); 329 Grafton Ave ($5,500); 178 Montana St ($5,150-$5,495); 126 Shields St ($5,000); 279 Ramsell St ($5,495); 3301 Mission St #301 ($5,800); 540 Griffith St ($6,500); 1670 Kirkwood Ave Unit B ($4,395); 351 Winding Way ($4,500); 352 Stoneridge Lane ($4,995); 767 Portola Street ($7,850); 651 University St ($5,995); 1301 Indiana St Unit 405 ($5,800); 696 De Haro St #1611 ($7,040); 1021 Lincoln Way ($4,800); 2430 33rd Ave ($4,600); 2186 12th Ave ($7,050); unnamed Golden Gate Heights 3bd/2.5ba ($7,995); "Lone Mountain" near USF Law ($4,495, wrong-bed-count); 18 Colonial Way ($4,690); 1874 Donner Ave Unit B ($4,900); unnamed Silver Terrace SFH ($5,700+). Two same-day entries were left in place per the sticky/out-of-scope exception used elsewhere in this ledger: 862 Pacheco St (over-budget + short-term-flavored lease) and 151 Friedell St Unit 103 (DAHLIA affordable-housing unit, out-of-scope rather than a plain over-budget verdict).
+
+## Watch (added 2026-12-05)
+- 626 Persia Ave, 94112 (Excelsior) | insufficient-data — $4,000, 3bd, "newly upgraded family home," available now; corroboration weak (Apartments.com + ApartmentList, likely same syndicated feed, not clearly 2 independent sources); no named landlord/PM found; no for-sale/hijack signal | $4,000 (weak corroboration) | 2026-12-05
+- 237 Paris St, 94112 (Excelsior) | insufficient-data/likely-stale — $4,000, 3bd/2ba; single-source (Apartments.com only), page shows "Check Back Soon for Upcoming Availability"; no named landlord/PM found | $4,000 (single-source, unconfirmed availability) | 2026-12-05
+- 2842 Taraval St Unit 3, 94116 (Outer Sunset) | insufficient-data — $3,700, 3bd/2ba top-floor unit, enclosed garage, primary suite w/ private deck; single-source (Apartments.com only), no named landlord/PM found, hijack check not yet run | $3,700 (single-source) | 2026-12-05
+- 3156 San Jose Ave, 94112 (Outer Mission) | insufficient-data/below-market flag — $3,200, 3bd/1ba upper flat; ~25%+ below the Excelsior/Outer Mission 3BR comps seen this run ($4,200-$4,500), no stated reason, approaching the 25%-below exclusion threshold; single-source only, no named landlord/PM found | $3,200 (single-source, below-market) | 2026-12-05
+- 65 Waterville St, 94124 (Silver Terrace) | insufficient-data/likely-stale — $3,950, 3bd/1ba/1,125sqft SFH; single-source (Trulia/Zillow-family), listing appears to date to March 2024 — likely long expired | $3,950 (single-source, stale) | 2026-12-05
+- 151 Shawnee Ave, 94112 (Mission Terrace) | insufficient-data/price-and-bed-count-conflicted, CAUTION — one source quotes $4,000/3bd-1ba, a second (Apartments.com) quotes $5,500/3bd-2ba for the same address; county/MLS record shows a 2bd/1ba house with conflicting "active $1,188,000" and "sold $1,300,000" sale statuses; mismatched specs plus nearby sale activity resembles the hijacked-listing profile, though could also be a multi-unit building — do not rank, exclude until a direct fetch resolves which unit/price (if any) is real | $4,000 vs $5,500 (unresolved, caution) | 2026-12-05
+
+## Pruned (60-day, over-budget, 2026-12-05)
+- Removed 3 entries dated 2026-10-06, all plain over-budget verdicts, now exactly 60 days old and past the retention window: 103 Stoneridge Ln, Crocker Amazon ($4,900+fees); 5032 Anza St, Outer Richmond ($5,500); 8100 Oceanview Ter #104, Oceanview ($4,995). The 2026-10-07-dated entries are 59 days old today, not yet past the threshold — left for next run.
