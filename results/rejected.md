@@ -35,14 +35,7 @@
 - 1035 Noe St, 94114 (Noe Valley) | over-budget + short-term-adjacent — furnished, 1-12 month flexible terms | $5,500 | 2026-10-02
 - "Spacious & Sunny 3 bed/2b modern Flat," Mission District | over-budget + presumed short-term/vacation-rental — listed on trip.com/Expedia/Travelocity hotel-booking sites | $4,500 | 2026-10-02
 - 1447 Lombard St, 94109 (Russian Hill/Union St, "Leading Properties") | below-market, no stated reason + stale — $3,700 is ~42% below the SF 3BR average per the listing's own framing, exceeds the 25%-below exclusion threshold with no explanation; listing itself flagged "updated over a month ago" (stale); no source link/corroborating platform ever found despite repeated searches across multiple runs (first flagged as an uncorroborated claim 10-01 via rotation.md's Leading SF row) — upgrading from "discarded, not adopted" to a firm reject | $3,700 | 2026-10-05
-- 609 Ashbury St (listed as 1501-1509 Haight St), Haight-Ashbury, 94117 | over-budget | $5,395 | 2026-10-07
-- 2213 Steiner St, Pacific Heights | over-budget | $24,995 | 2026-10-07
-- 638 19th St #11, Dogpatch, 94107 | over-budget | $8,995 | 2026-10-07
-- 584 Wisconsin St, Potrero Hill | over-budget | $4,850 | 2026-10-07
-- 454 Pennsylvania Ave, Potrero Hill | over-budget | $9,450 | 2026-10-07
 - 1046 Rhode Island St, Potrero Hill | not-whole-unit (room-share), STICKY | — | 2026-10-07
-- 2125 Bryant St, Mission | over-budget | $10,995 | 2026-10-07
-- 2824 Folsom St, Mission | over-budget | $7,500 | 2026-10-07
 - 4303 24th St, Noe Valley | over-budget | $5,950 | 2026-10-17
 - 642 Mississippi St, Potrero Hill | over-budget | $12,850 | 2026-10-17
 - 2290 3rd St, Potrero Hill/Dogpatch border | over-budget | $6,000 | 2026-10-17
@@ -110,7 +103,7 @@
 - "Discover Your Dream Home: An Elegant 3-Bed, 1.5-Bath Oasis," Crocker Amazon (ApartmentList) | real single-family-home listing (2 beds up + 1 bed/den down, W/D in garage, near John McLaren Park) but no street address or rent price recoverable via repeated searches; neighborhood avg $3,016-$5,305 — insufficient data to evaluate | unknown | 2026-09-16
 - "Spacious 3-Bedroom Portola Home with Private Yard & Remodeled Bath" (CL, quoted $2,230) | no address recoverable; $2,230 is far below any plausible Portola 3BR price (median ~$3,800) with no stated reason — presumed misattribution/stale or scam-adjacent; do not add unless a fuller listing with address surfaces | $2,230 (unconfirmed, likely misattributed) | 2026-09-16
 - Bennett Lofts, 530 Brannan St, 94107 (SOMA) | likely over-budget — building floor-plan range $4,359-$5,059 (studios from $3,577); no 3BR-specific price isolated but the range implies 3BR lofts sit above the $4,300 ceiling; watch for a confirmed 3BR digit before evaluating further | unknown (implied over-ceiling) | 2026-09-16
-- 1830 Alemany Blvd #301, 94112 (Outer Mission/Cayuga, Atlas Property Group) | over-budget — price rose to $4,325 (2-source corroborated: Redfin + PadMapper, unit-specific 3bd/2ba/900sqft), exceeding the $4,300 ceiling; previously tracked in seen.md as negotiate at $4,150, moved to rejected 09-16; watch for a drop back to ≤$4,300 | $4,325 | 2026-09-16
+- 1830 Alemany Blvd #301, 94112 (Outer Mission/Cayuga, Atlas Property Group) | over-budget — price rose to $4,325 (2-source corroborated: Redfin + PadMapper, unit-specific 3bd/2ba/900sqft), exceeding the $4,300 ceiling; previously tracked in seen.md as negotiate at $4,150, moved to rejected 09-16; watch for a drop back to ≤$4,300; 12-06: a new single-source $3,330 figure surfaced (Zumper, cross-attributed via an unrelated "732 San Jose Ave" page) — classic search-summary misattribution pattern (cf. 3386 Market St/1249 Kearny St/2936 Cesar Chavez St), NOT adopted per the price-disagreement rule; governing $4,325 over-budget verdict stands | $4,325 (governing) vs $3,330 (discredited misattribution) | 2026-09-16
 - 1311 Palou Ave, 94124 (Bayview) | over-budget | $4,800, 3bd/2ba, in-unit W/D, annual lease | 2026-11-06
 - 823 Ingerson Ave, 94124 (Bayview) | over-budget | $4,900, 3bd/2ba remodeled | 2026-11-06
 - 8 Milton St, 94112 (Excelsior/Crocker Amazon) | over-budget/stale | $4,950 (Rentable), 3bd/2ba, 2,140 sqft, page shows "0 Available" | 2026-11-06
@@ -519,3 +512,23 @@
 
 ## Pruned (60-day, over-budget, 2026-12-05)
 - Removed 3 entries dated 2026-10-06, all plain over-budget verdicts, now exactly 60 days old and past the retention window: 103 Stoneridge Ln, Crocker Amazon ($4,900+fees); 5032 Anza St, Outer Richmond ($5,500); 8100 Oceanview Ter #104, Oceanview ($4,995). The 2026-10-07-dated entries are 59 days old today, not yet past the threshold — left for next run.
+
+## Rejected (added 2026-12-06)
+- 591 Monterey Blvd, Sunnyside, 94127 | below-market, no stated reason — $2,975 is far below the Sunnyside 3BR comps already in this ledger ($4,000-$6,500+), exceeding the 25%-below exclusion threshold; listing's only stated explanation is "renovated," not sufficient per CLAUDE.md; hijack check found no for-sale listing at this exact address (only neighboring Monterey Blvd addresses for sale) — not a hijack pattern, but price-sanity fails outright | $2,975 | 2026-12-06
+- 5800 3rd St, Bayview | likely misattribution/farm pattern — $3,850/3bd/2ba listing's own description claims "Twin Peaks views," geographically implausible for a 3rd St/Bayview address; matches the established copy-pasted/mismatched-description pattern this ledger has rejected before (cf. 3386 Market St, 1249 Kearny St, 2936 Cesar Chavez St); a different unit at this same address (#1119/#1418) was already pruned as a stale over-budget reject — do not adopt without independent, address-matched corroboration | $3,850 (unconfirmed, likely misattributed) | 2026-12-06
+- 214 Miramar Ave, Ingleside | over-budget | $4,700 | 2026-12-06
+- 237 Lee Ave, Ingleside | over-budget | $4,995 | 2026-12-06
+- 360 Baltimore Way, Crocker Amazon | over-budget | $4,800 | 2026-12-06
+- 1747 46th Ave, Outer Sunset | over-budget | $4,500 | 2026-12-06
+- 1910 32nd Ave, Outer Richmond | over-budget | $4,400 | 2026-12-06
+- 1314 Fulton St Unit A, NOPA | over-budget | $4,495 | 2026-12-06
+- 1118 Prague St, Crocker Amazon | over-budget | $4,950 (starting at) | 2026-12-06
+
+## Watch (added 2026-12-06)
+- 4343 3rd St Unit 305, Bayview, 94124 | insufficient-data — $4,300 (at ceiling), 3bd/2ba, ~1,150 sqft; corroboration FAILS — only Zillow + HotPads surfaced, which count as ONE Zillow-family source per CLAUDE.md, no independent 2nd platform found; no named contact/PM found either; building has several unrelated individual condo units separately for sale (#202, #403, #206) — normal for a large complex, NOT a hijack signal on its own — watch for a 2nd independent platform and a named contact before considering | $4,300 (single-family-source) | 2026-12-06
+- 938 Ingerson Ave, Bayview, 94124 | insufficient-data — $4,100, 3bd/1.5ba; single-source (ApartmentFinder only), no 2nd platform, no named contact found | $4,100 (single-source) | 2026-12-06
+- 735 Portola Dr, 94127 | insufficient-data — $3,900, 3bd/1ba, ~2,250 sqft flat; single-source (Apartments.com), page shows "Check Back Soon for Upcoming Availability" | $3,900 (unconfirmed availability) | 2026-12-06
+- 1780 23rd Ave #1, Outer Sunset, 94122 | insufficient-data/below-market flag — $4,200, 3bd house; single-source (HotPads), which itself flags this listing as ~$1,476 below the Outer Sunset 3BR median with no stated reason — needs the percentage quantified against a 2nd source before a below-market verdict can be applied | $4,200 (single-source, below-market flag) | 2026-12-06
+
+## Pruned (60-day, over-budget, 2026-12-06)
+- Removed 7 entries dated 2026-10-07, all plain over-budget verdicts, now 60 days old and past the retention window: 609 Ashbury St/1501-1509 Haight St, Haight-Ashbury ($5,395); 2213 Steiner St, Pacific Heights ($24,995); 638 19th St #11, Dogpatch ($8,995); 584 Wisconsin St, Potrero Hill ($4,850); 454 Pennsylvania Ave, Potrero Hill ($9,450); 2125 Bryant St, Mission ($10,995); 2824 Folsom St, Mission ($7,500). The same-dated 1046 Rhode Island St entry (not-whole-unit, STICKY) was left in place per the pruning rule.
