@@ -243,6 +243,12 @@
 ## Watch (added 2026-10-17)
 - 169 Putnam St, Bernal Heights, 94110 (Geebo, "remodeled mid-century modern 3bd/2ba home") | insufficient-data — no rent price recoverable despite repeated search; not the same address as the already-rejected 256 Putnam St ($5,400) | unknown | 2026-10-17
 
+## Watch (added 2026-12-07)
+- 350 Brunswick St, 94112 (Crocker Amazon) | insufficient-data/likely-stale — $4,000, 3bd (upper 2BR + lower 1BR w/ desk area); single-source (Apartments.com only), no 2nd platform, no named landlord/PM; page shows "Check Back Soon for Upcoming Availability" | $4,000 (single-source, unconfirmed availability) | 2026-12-07
+- 682 Geneva Ave, 94112 (Cayuga) | insufficient-data — $4,250 (would be negotiate-band), 3bd/2ba/1,000sqft; single-source (Apartments.com only), no named landlord/PM found (bare phone 415-230-8889) | $4,250 (single-source) | 2026-12-07
+- 39 Bruton St (Isle House), 94130 (Treasure Island) | insufficient-data — large Greystar/Bozzuto-managed building with BMR units mixed in; studio-3BR range quoted $3,020-$7,065+fees, no unit-specific 3BR price isolated | unknown (range implies possibly in-budget) | 2026-12-07
+- 20 Naylor St, 94112 (Crocker Amazon) | stale — showing dates recovered from 2021; not a live listing, do not re-add unless a fresh dated listing surfaces | $4,000 (stale, 2021) | 2026-12-07
+
 ## Rejected (added 2026-10-21)
 - 40 Valdez Ave, St. Francis Wood, 94127 | over-budget | $4,950 | 2026-10-21
 - 133 Granville Way, St. Francis Wood, 94127 | over-budget (different unit/street number from the already-rejected 174 Granville Way) | $7,500 | 2026-10-21
