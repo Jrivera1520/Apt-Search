@@ -538,3 +538,9 @@
 
 ## Pruned (60-day, over-budget, 2026-12-06)
 - Removed 7 entries dated 2026-10-07, all plain over-budget verdicts, now 60 days old and past the retention window: 609 Ashbury St/1501-1509 Haight St, Haight-Ashbury ($5,395); 2213 Steiner St, Pacific Heights ($24,995); 638 19th St #11, Dogpatch ($8,995); 584 Wisconsin St, Potrero Hill ($4,850); 454 Pennsylvania Ave, Potrero Hill ($9,450); 2125 Bryant St, Mission ($10,995); 2824 Folsom St, Mission ($7,500). The same-dated 1046 Rhode Island St entry (not-whole-unit, STICKY) was left in place per the pruning rule.
+
+## Rejected (added 2026-12-08)
+- 1764 Quesada Ave, 94124 (Bayview/Silver Terrace) | over-budget after price-disagreement resolution — corroborated real price $4,400 (2-source: Apartments.com + Redfin, 3bd/2ba), discrediting a single-source $3,650 outlier that surfaced in this run's discovery sweep; hijack check clean (no active for-sale listing found) | $4,400 (corroborated) vs $3,650 (discredited single-source) | 2026-12-08
+
+## Pruned (60-day, over-budget, 2026-12-08)
+- Removed 1 entry dated 2026-10-09 (790 Church St, Glen Park, $4,325), a plain over-budget verdict, now 60 days old and past the retention window. The same-dated 646 Natoma St (note-update to a 2026-09-03 price-disagreement entry) and 1506 Leavenworth St (below-market verdict) are not plain over-budget verdicts and were left in place per the pruning rule.
