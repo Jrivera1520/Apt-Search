@@ -164,13 +164,14 @@
 ## Pruned (60-day, over-budget, 2026-12-03)
 - Removed 5 entries dated 2026-10-04, all plain over-budget verdicts, now 60 days old and past the retention window: 2410 33rd Ave #302 ($6,495); 4024 Lawton Street ($6,950); 1914 Judah St #2 ($5,000); 2167 40th Ave ($6,995); 1293 34th Ave ($5,600). The same-day 736 Silver Ave entry (misattribution verdict, not plain over-budget) was left in place per the pruning rule.
 
+## Pruned (60-day, over-budget, 2026-12-09)
+- Removed 2 entries dated 2026-10-09/2026-10-10, plain over-budget verdicts now 60+ days old: 790 Church St, Glen Park ($4,325); 363 6th St, SOMA ($4,595). Compound-verdict entries from the same date range (862 Pacheco St short-term-flavored, 646 Natoma St price-note-update, 1506 Leavenworth St below-market) were left in place per the pruning rule.
+
 ## Rejected (added 2026-11-16)
 - 29 Auburn St, 94133 (Nob Hill/Chinatown border) | over-budget — resolves the 2026-10-12/2026-10-27 insufficient-data watch item; now found at $4,995/3bd-1ba via a Redfin aggregator | $4,995 | 2026-11-16
 - 151 Friedell St Unit 103, Hunters Point Block 52/54, 94124 | out-of-scope — DAHLIA income-restricted affordable-housing unit, not an open-market rental | $1,674 (not comparable) | 2026-10-03
 - 646 Natoma St, 94103 (SOMA) | note update to the existing 2026-09-03 over-budget reject ($4,350-$4,450): a conflicting $3,395 single-source figure surfaced 2026-10-03 (aptsearch.northeastern.edu, no 2nd-platform corroboration) — discredited per the price-disagreement rule, NOT adopted; original over-budget verdict stands; 10-08: the same low figure resurfaced again framed as "2-source" ($3,395-$3,995 spread) but the source could not be clearly distinguished from the already-discredited single-source figure — original $4,350-$4,450 governing verdict stands, not re-litigated | $3,395 (discredited single-source) vs $4,350-$4,450 (governing) | 2026-10-08
 - 1506 Leavenworth St, 94109 (Nob Hill) | below-market, no stated reason that can be externally verified — $4,099 is ~53% below Zumper's quoted Nob Hill 3BR average, far exceeding the 25%-below exclusion threshold; listing's own "rent-controlled" framing is a self-reported claim, not an externally verifiable fact (a listing's statements about itself are never a legitimacy positive per CLAUDE.md), and SF's vacancy-decontrol rules mean a fresh tenancy would not typically be priced this far below market on rent-control grounds alone; 2-platform corroborated (Zumper + Rentable) and manager "Progressive Property Group, Inc." named but unverified as managing this specific building — price-sanity fails outright regardless of corroboration | $4,099 | 2026-10-08
-- 790 Church St, 94114 (Glen Park) | over-budget | $4,325 | 2026-10-09
-- 363 6th St, 94103 (SOMA) | over-budget | $4,595 | 2026-10-10
 - 542 Vienna St, 94112 (Excelsior) | over-budget — price disagreement across sources ($4,600 Rentler/Zumper vs $5,400 ApartmentList) but even the low figure exceeds the ceiling | $4,600-$5,400 | 2026-10-11
 - 668 Capp St, 94110 (Mission) | over-budget — re-checked 2026-11-04: cleanly reconfirmed unchanged ($4,795, Apartments.com+ForRent+ApartmentList, MLS figure $4,700); a conflicting single-source "$3,800" figure surfaced via a Chandler Properties PM-site spot-check, discredited per the price-disagreement rule (stale/misattributed, not adopted) | $4,795 | 2026-10-12
 - 147 Forest View Drive, Lakeshore | over-budget | $4,995 | 2026-10-13
@@ -251,6 +252,13 @@
 
 ## Rejected (added 2026-10-21)
 - 40 Valdez Ave, St. Francis Wood, 94127 | over-budget | $4,950 | 2026-10-21
+
+## Rejected (added 2026-12-09)
+- 16-22 Dearborn St Unit 22, 94110 (Mission/Dolores) | over-budget — governing price is $4,495 (Apartments.com, 3bd/1ba, available now), not the $4,195 a search snippet implied | $4,495 | 2026-12-09
+- The Presidio Residences, 94129 (Presidio) | over-budget — 3BR units run ~$4,700-$5,100+ per RentCafe/individual unit listings (1545-C Pershing Dr $4,850; 1290-B Storey Ave $7,100); the "$3,900+/mo" figure that surfaced is a building-wide base rent starting at a lower bedroom count, not a 3BR quote | $4,700-$5,100+ | 2026-12-09
+
+## Watch (added 2026-12-09)
+- 852 Niagara Ave, 94112 (Ingleside) | insufficient-data/bed-count-ambiguous — $3,295, Apartments.com tags "3bd/1ba/988sqft" but the listing's own description reads "two large bedrooms plus one bonus room," same bed-count-ambiguity pattern as other already-rejected "bonus room" listings; single-source, no named landlord/PM (bare phone 628-241-0279 only) | $3,295 (unconfirmed bed count) | 2026-12-09
 - 133 Granville Way, St. Francis Wood, 94127 | over-budget (different unit/street number from the already-rejected 174 Granville Way) | $7,500 | 2026-10-21
 - 141 Juanita Way, St. Francis Wood, 94127 | over-budget | $6,100 | 2026-10-21
 - 491 Madrid St, Sunnyside, 94112 | wrong-bed-count (4BR not 3BR) + over-budget | $7,200 | 2026-10-21
