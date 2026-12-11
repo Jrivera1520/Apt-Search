@@ -247,11 +247,20 @@
 ## Watch (added 2026-12-07)
 - 350 Brunswick St, 94112 (Crocker Amazon) | insufficient-data/likely-stale — $4,000, 3bd (upper 2BR + lower 1BR w/ desk area); single-source (Apartments.com only), no 2nd platform, no named landlord/PM; page shows "Check Back Soon for Upcoming Availability" | $4,000 (single-source, unconfirmed availability) | 2026-12-07
 - 682 Geneva Ave, 94112 (Cayuga) | insufficient-data — $4,250 (would be negotiate-band), 3bd/2ba/1,000sqft; single-source (Apartments.com only), no named landlord/PM found (bare phone 415-230-8889) | $4,250 (single-source) | 2026-12-07
-- 39 Bruton St (Isle House), 94130 (Treasure Island) | insufficient-data — large Greystar/Bozzuto-managed building with BMR units mixed in; studio-3BR range quoted $3,020-$7,065+fees, no unit-specific 3BR price isolated | unknown (range implies possibly in-budget) | 2026-12-07
 - 20 Naylor St, 94112 (Crocker Amazon) | stale — showing dates recovered from 2021; not a live listing, do not re-add unless a fresh dated listing surfaces | $4,000 (stale, 2021) | 2026-12-07
 
 ## Rejected (added 2026-10-21)
 - 40 Valdez Ave, St. Francis Wood, 94127 | over-budget | $4,950 | 2026-10-21
+
+## Rejected (added 2026-12-11)
+- 39 Bruton St (Isle House), 94130 (Treasure Island) | over-budget — RESOLVED from the 2026-12-07 watch item: RentCafe's own Isle House page states the 3-bedroom floorplan rents at $7,635/mo, well over the ceiling (the building's studio-3BR range was masking this) | $7,635 | 2026-12-11
+- 3289 22nd St, 94110 (Mission) | over-budget | $6,500 | 2026-12-11
+- 3014 26th St, 94110 (Mission) | over-budget | $8,000 | 2026-12-11
+- 657 Castro St, 94114 (Castro) | over-budget | $6,495 | 2026-12-11
+- 135 Eureka St, 94114 (Eureka Valley) | over-budget | $5,595 | 2026-12-11
+- 8 Jordan Ave Unit 2, 94118 (Jordan Park) | over-budget/stale — $4,495, listing dated 2023 | $4,495 (stale, 2023) | 2026-12-11
+- 3907 California St, 94118 (Presidio Heights) | over-budget | $5,000-$7,000 | 2026-12-11
+- 831 24th Ave, 94121 (Outer Richmond, via West Coast Property Management spot-check) | over-budget | $6,295 | 2026-12-11
 
 ## Rejected (added 2026-12-09)
 - 16-22 Dearborn St Unit 22, 94110 (Mission/Dolores) | over-budget — governing price is $4,495 (Apartments.com, 3bd/1ba, available now), not the $4,195 a search snippet implied | $4,495 | 2026-12-09
