@@ -172,13 +172,7 @@
 - 151 Friedell St Unit 103, Hunters Point Block 52/54, 94124 | out-of-scope — DAHLIA income-restricted affordable-housing unit, not an open-market rental | $1,674 (not comparable) | 2026-10-03
 - 646 Natoma St, 94103 (SOMA) | note update to the existing 2026-09-03 over-budget reject ($4,350-$4,450): a conflicting $3,395 single-source figure surfaced 2026-10-03 (aptsearch.northeastern.edu, no 2nd-platform corroboration) — discredited per the price-disagreement rule, NOT adopted; original over-budget verdict stands; 10-08: the same low figure resurfaced again framed as "2-source" ($3,395-$3,995 spread) but the source could not be clearly distinguished from the already-discredited single-source figure — original $4,350-$4,450 governing verdict stands, not re-litigated | $3,395 (discredited single-source) vs $4,350-$4,450 (governing) | 2026-10-08
 - 1506 Leavenworth St, 94109 (Nob Hill) | below-market, no stated reason that can be externally verified — $4,099 is ~53% below Zumper's quoted Nob Hill 3BR average, far exceeding the 25%-below exclusion threshold; listing's own "rent-controlled" framing is a self-reported claim, not an externally verifiable fact (a listing's statements about itself are never a legitimacy positive per CLAUDE.md), and SF's vacancy-decontrol rules mean a fresh tenancy would not typically be priced this far below market on rent-control grounds alone; 2-platform corroborated (Zumper + Rentable) and manager "Progressive Property Group, Inc." named but unverified as managing this specific building — price-sanity fails outright regardless of corroboration | $4,099 | 2026-10-08
-- 542 Vienna St, 94112 (Excelsior) | over-budget — price disagreement across sources ($4,600 Rentler/Zumper vs $5,400 ApartmentList) but even the low figure exceeds the ceiling | $4,600-$5,400 | 2026-10-11
 - 668 Capp St, 94110 (Mission) | over-budget — re-checked 2026-11-04: cleanly reconfirmed unchanged ($4,795, Apartments.com+ForRent+ApartmentList, MLS figure $4,700); a conflicting single-source "$3,800" figure surfaced via a Chandler Properties PM-site spot-check, discredited per the price-disagreement rule (stale/misattributed, not adopted) | $4,795 | 2026-10-12
-- 147 Forest View Drive, Lakeshore | over-budget | $4,995 | 2026-10-13
-- 333 18th Ave, Central Richmond | over-budget | $4,950 plus fees | 2026-10-13
-- 479 24th Ave #3, Central Richmond | over-budget | $6,900 | 2026-10-13
-- "Curtis St," Crocker Amazon (furnished SFH) | over-budget + bed-count ambiguous (described as 2bd + bonus room, not a confirmed 3bd) | $4,995 | 2026-10-13
-- 1240 Sanchez Street, Noe Valley | over-budget — resolves the 2026-10-02 watch entry ("insufficient-data, no price recoverable"); now priced | $7,495 | 2026-10-13
 - 76 Los Palmos Dr, Miraloma Park, 94127 | over-budget | $4,950 | 2026-10-15
 - 730 Myra Way, Miraloma Park, 94127 | over-budget | $6,500 | 2026-10-15
 - 1430 Stockton St, North Beach/Chinatown border, 94133 | over-budget | $4,350 | 2026-10-15
@@ -561,3 +555,16 @@
 
 ## Pruned (60-day, over-budget, 2026-12-08)
 - Removed 1 entry dated 2026-10-09 (790 Church St, Glen Park, $4,325), a plain over-budget verdict, now 60 days old and past the retention window. The same-dated 646 Natoma St (note-update to a 2026-09-03 price-disagreement entry) and 1506 Leavenworth St (below-market verdict) are not plain over-budget verdicts and were left in place per the pruning rule.
+
+## Rejected (added 2026-12-12)
+- 348 Hyde St Unit 11, 94109 (Tenderloin/Nob Hill border, via BanCal PM spot-check) | over-budget | $4,995 | 2026-12-12
+- 1074 Union St, 94133 (Telegraph Hill/North Beach, via Mosser PM spot-check) | over-budget | $5,995 | 2026-12-12
+- 952 Sutter St, 94108 (Downtown/Union Square, via Mosser PM spot-check) | over-budget — conflicting rented/available status across sources | $5,995-$6,495 | 2026-12-12
+
+## Watch (added 2026-12-12)
+- 400 Wilde Ave, 94134 (Visitacion Valley) | insufficient-data/price-conflicted [SNIPPET-ONLY] — two single-source Apartments.com pages disagree ($4,000 "Unit 1," flagged "Check Back Soon," vs $4,500 "Unit 400 Wilde," available now, 3bd/2ba, $4,000 deposit); no 2nd independent platform corroborates either figure; straddles/exceeds the $4,300 ceiling either way; no named landlord/PM found — not adopted per price-disagreement rule | $4,000-$4,500 (unresolved) | 2026-12-12
+- 618 Natoma St, 94103 (SOMA) | insufficient-data/likely misattribution [SNIPPET-ONLY] — a search snippet implied in-budget units (#2/#3/#4 at $3,900/$3,600/$3,600, "reduced from $4,500") but a follow-up found no current 3BR rent confirmed at this exact address (only a no-price community page); a very similar spec (2ba/1,200sqft) also appears one block over as the already-rejected 516 Natoma St Unit 3 ($4,100, below-market reject 2026-11-12) — may be the same inventory mis-attributed to a different house number | $3,600-$3,900 (unconfirmed, likely misattributed) | 2026-12-12
+- 179 Arleta Ave, 94134 (Visitacion Valley) | insufficient-data/stale [SNIPPET-ONLY] — Zumper profile page exists (cites "32% below SF average" trend line) but shows no active listing and its rent-history table is dated through 2024; no current dollar figure or availability found | unknown (stale, no active listing) | 2026-12-12
+
+## Pruned (60-day, over-budget, 2026-12-12)
+- Removed 5 entries dated 2026-10-13, all plain over-budget verdicts (one with a secondary bed-count-ambiguous note, over-budget controlling), now 60 days old and past the retention window: 147 Forest View Drive, Lakeshore ($4,995); 333 18th Ave, Central Richmond ($4,950 plus fees); 479 24th Ave #3, Central Richmond ($6,900); "Curtis St," Crocker Amazon ($4,995, bed-count-ambiguous); 1240 Sanchez Street, Noe Valley ($7,495). Also caught up 1 overdue entry dated 2026-10-11 (542 Vienna St, Excelsior, $4,600-$5,400, plain over-budget, missed on prior passes — now 62 days old).
