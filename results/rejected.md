@@ -568,3 +568,10 @@
 
 ## Pruned (60-day, over-budget, 2026-12-12)
 - Removed 5 entries dated 2026-10-13, all plain over-budget verdicts (one with a secondary bed-count-ambiguous note, over-budget controlling), now 60 days old and past the retention window: 147 Forest View Drive, Lakeshore ($4,995); 333 18th Ave, Central Richmond ($4,950 plus fees); 479 24th Ave #3, Central Richmond ($6,900); "Curtis St," Crocker Amazon ($4,995, bed-count-ambiguous); 1240 Sanchez Street, Noe Valley ($7,495). Also caught up 1 overdue entry dated 2026-10-11 (542 Vienna St, Excelsior, $4,600-$5,400, plain over-budget, missed on prior passes — now 62 days old).
+
+## Rejected (added 2026-12-13)
+- 732 Green St, 94133 (North Beach/Telegraph Hill) | below-market, no stated reason — $3,600-$3,750 (price disagreement across 2 sources, neither 2-platform-confirmed) is ~50-52% below the North Beach/Telegraph Hill 3BR median (~$7,473, per this ledger's established 1548 Powell St comp), far exceeding the 25%-below exclusion threshold with no stated reason; no named landlord/PM/brokerage found (contact check fails); hijack check clean (no active/recent for-sale listing found for this address) | $3,600-$3,750 | 2026-12-13
+
+## Watch (added 2026-12-13)
+- 736 San Jose Ave, San Francisco (Noe Valley/Glen Park/Mission border) | insufficient-data — distinct address from the already-rejected 730 San Jose Ave ($5,995, over-budget, 2026-12-11); a Craigslist post confirms a 3bd/1ba "bright" unit exists at this address, but no price was recoverable from the search snippet | unknown | 2026-12-13
+- 852 Niagara Ave, 94112 (Ingleside) | re-surfaced in this run's discovery sweep, same verdict as the 2026-12-09 watch item — still single-source (Apartments.com only), bed-count ambiguous ("two large bedrooms plus one bonus room"), contact is a first-name-only "Anthony" with no verifiable firm; not adopted | $3,295 (unconfirmed bed count) | 2026-12-13
