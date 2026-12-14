@@ -173,9 +173,6 @@
 - 646 Natoma St, 94103 (SOMA) | note update to the existing 2026-09-03 over-budget reject ($4,350-$4,450): a conflicting $3,395 single-source figure surfaced 2026-10-03 (aptsearch.northeastern.edu, no 2nd-platform corroboration) — discredited per the price-disagreement rule, NOT adopted; original over-budget verdict stands; 10-08: the same low figure resurfaced again framed as "2-source" ($3,395-$3,995 spread) but the source could not be clearly distinguished from the already-discredited single-source figure — original $4,350-$4,450 governing verdict stands, not re-litigated | $3,395 (discredited single-source) vs $4,350-$4,450 (governing) | 2026-10-08
 - 1506 Leavenworth St, 94109 (Nob Hill) | below-market, no stated reason that can be externally verified — $4,099 is ~53% below Zumper's quoted Nob Hill 3BR average, far exceeding the 25%-below exclusion threshold; listing's own "rent-controlled" framing is a self-reported claim, not an externally verifiable fact (a listing's statements about itself are never a legitimacy positive per CLAUDE.md), and SF's vacancy-decontrol rules mean a fresh tenancy would not typically be priced this far below market on rent-control grounds alone; 2-platform corroborated (Zumper + Rentable) and manager "Progressive Property Group, Inc." named but unverified as managing this specific building — price-sanity fails outright regardless of corroboration | $4,099 | 2026-10-08
 - 668 Capp St, 94110 (Mission) | over-budget — re-checked 2026-11-04: cleanly reconfirmed unchanged ($4,795, Apartments.com+ForRent+ApartmentList, MLS figure $4,700); a conflicting single-source "$3,800" figure surfaced via a Chandler Properties PM-site spot-check, discredited per the price-disagreement rule (stale/misattributed, not adopted) | $4,795 | 2026-10-12
-- 76 Los Palmos Dr, Miraloma Park, 94127 | over-budget | $4,950 | 2026-10-15
-- 730 Myra Way, Miraloma Park, 94127 | over-budget | $6,500 | 2026-10-15
-- 1430 Stockton St, North Beach/Chinatown border, 94133 | over-budget | $4,350 | 2026-10-15
 
 ## Watch (added 2026-10-03)
 - "Point Lobos Ave & 45th Ave," Outer Richmond | insufficient-data — Zumper snippet implies ~$4,295 (20% below Outer Richmond 3BR avg, 10-25% tour-first band) but only a cross-street, no street number recoverable | ~$4,295 (unconfirmed address) | 2026-10-03
@@ -569,9 +566,19 @@
 ## Pruned (60-day, over-budget, 2026-12-12)
 - Removed 5 entries dated 2026-10-13, all plain over-budget verdicts (one with a secondary bed-count-ambiguous note, over-budget controlling), now 60 days old and past the retention window: 147 Forest View Drive, Lakeshore ($4,995); 333 18th Ave, Central Richmond ($4,950 plus fees); 479 24th Ave #3, Central Richmond ($6,900); "Curtis St," Crocker Amazon ($4,995, bed-count-ambiguous); 1240 Sanchez Street, Noe Valley ($7,495). Also caught up 1 overdue entry dated 2026-10-11 (542 Vienna St, Excelsior, $4,600-$5,400, plain over-budget, missed on prior passes — now 62 days old).
 
+## Pruned (60-day, over-budget, 2026-12-14)
+- Removed 3 entries dated 2026-10-15, all plain over-budget verdicts, now exactly 60 days old and past the retention window: 76 Los Palmos Dr, Miraloma Park ($4,950); 730 Myra Way, Miraloma Park ($6,500); 1430 Stockton St, North Beach/Chinatown border ($4,350). The same-dated insufficient-data entries (724 Teresita Blvd, 425 Hyde St) are watch items, not plain over-budget verdicts, and were left in place per the pruning rule. The 2026-10-12-dated 668 Capp St entry carries a re-check-note/price-disagreement narrative rather than a plain single-line over-budget verdict and was left in place per the compound-entry exception used elsewhere in this ledger.
+
 ## Rejected (added 2026-12-13)
 - 732 Green St, 94133 (North Beach/Telegraph Hill) | below-market, no stated reason — $3,600-$3,750 (price disagreement across 2 sources, neither 2-platform-confirmed) is ~50-52% below the North Beach/Telegraph Hill 3BR median (~$7,473, per this ledger's established 1548 Powell St comp), far exceeding the 25%-below exclusion threshold with no stated reason; no named landlord/PM/brokerage found (contact check fails); hijack check clean (no active/recent for-sale listing found for this address) | $3,600-$3,750 | 2026-12-13
 
 ## Watch (added 2026-12-13)
 - 736 San Jose Ave, San Francisco (Noe Valley/Glen Park/Mission border) | insufficient-data — distinct address from the already-rejected 730 San Jose Ave ($5,995, over-budget, 2026-12-11); a Craigslist post confirms a 3bd/1ba "bright" unit exists at this address, but no price was recoverable from the search snippet | unknown | 2026-12-13
 - 852 Niagara Ave, 94112 (Ingleside) | re-surfaced in this run's discovery sweep, same verdict as the 2026-12-09 watch item — still single-source (Apartments.com only), bed-count ambiguous ("two large bedrooms plus one bonus room"), contact is a first-name-only "Anthony" with no verifiable firm; not adopted | $3,295 (unconfirmed bed count) | 2026-12-13
+
+## Rejected (added 2026-12-14)
+- 816 Stanyan St, 94117 (Cole Valley/Haight border) | over-budget | $4,700 | 2026-12-14
+- 126 Shields St, 94132 (Merced Heights) | over-budget | $5,000 | 2026-12-14
+- 154 Merced Ave, 94127 (Forest Hill Extension) | over-budget | $9,995 | 2026-12-14
+- 3110 Ocean Ave, 94132 (Merced Manor/Parkmerced) | over-budget | $6,500 | 2026-12-14
+- 131 Bella Vista Way, 94127 (Miraloma Park) | over-budget | $6,250 | 2026-12-14
