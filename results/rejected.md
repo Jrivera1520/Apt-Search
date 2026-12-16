@@ -36,11 +36,6 @@
 - "Spacious & Sunny 3 bed/2b modern Flat," Mission District | over-budget + presumed short-term/vacation-rental — listed on trip.com/Expedia/Travelocity hotel-booking sites | $4,500 | 2026-10-02
 - 1447 Lombard St, 94109 (Russian Hill/Union St, "Leading Properties") | below-market, no stated reason + stale — $3,700 is ~42% below the SF 3BR average per the listing's own framing, exceeds the 25%-below exclusion threshold with no explanation; listing itself flagged "updated over a month ago" (stale); no source link/corroborating platform ever found despite repeated searches across multiple runs (first flagged as an uncorroborated claim 10-01 via rotation.md's Leading SF row) — upgrading from "discarded, not adopted" to a firm reject | $3,700 | 2026-10-05
 - 1046 Rhode Island St, Potrero Hill | not-whole-unit (room-share), STICKY | — | 2026-10-07
-- 4303 24th St, Noe Valley | over-budget | $5,950 | 2026-10-17
-- 642 Mississippi St, Potrero Hill | over-budget | $12,850 | 2026-10-17
-- 2290 3rd St, Potrero Hill/Dogpatch border | over-budget | $6,000 | 2026-10-17
-- 857 Lombard St, Russian Hill (diggz.co) | over-budget | $4,895 | 2026-10-17
-- 2707 23rd St #3, Mission (cross-listed Potrero Hill) | over-budget | $12,500 | 2026-10-17
 - 226 10th Ave, Inner Richmond | over-budget | $4,400 | 2026-10-18
 - 445 Scott St #3, Lower Haight | over-budget | $7,400 | 2026-10-18
 - 2518 46th Ave, 94116 (Outer Sunset) | over-budget | $5,700 | 2026-10-19
@@ -569,6 +564,9 @@
 ## Pruned (60-day, over-budget, 2026-12-14)
 - Removed 3 entries dated 2026-10-15, all plain over-budget verdicts, now exactly 60 days old and past the retention window: 76 Los Palmos Dr, Miraloma Park ($4,950); 730 Myra Way, Miraloma Park ($6,500); 1430 Stockton St, North Beach/Chinatown border ($4,350). The same-dated insufficient-data entries (724 Teresita Blvd, 425 Hyde St) are watch items, not plain over-budget verdicts, and were left in place per the pruning rule. The 2026-10-12-dated 668 Capp St entry carries a re-check-note/price-disagreement narrative rather than a plain single-line over-budget verdict and was left in place per the compound-entry exception used elsewhere in this ledger.
 
+## Pruned (60-day, over-budget, 2026-12-16)
+- Removed 5 entries dated 2026-10-17, all plain over-budget verdicts, now exactly 60 days old and past the retention window: 4303 24th St, Noe Valley ($5,950); 642 Mississippi St, Potrero Hill ($12,850); 2290 3rd St, Potrero Hill/Dogpatch border ($6,000); 857 Lombard St, Russian Hill ($4,895); 2707 23rd St #3, Mission/Potrero Hill ($12,500). The same-dated 169 Putnam St watch item is insufficient-data, not a plain over-budget verdict, and was left in place. The 2026-10-18-dated entries (226 10th Ave $4,400; 445 Scott St #3 $7,400) are 59 days old today, not yet past the threshold — left for next run.
+
 ## Rejected (added 2026-12-13)
 - 732 Green St, 94133 (North Beach/Telegraph Hill) | below-market, no stated reason — $3,600-$3,750 (price disagreement across 2 sources, neither 2-platform-confirmed) is ~50-52% below the North Beach/Telegraph Hill 3BR median (~$7,473, per this ledger's established 1548 Powell St comp), far exceeding the 25%-below exclusion threshold with no stated reason; no named landlord/PM/brokerage found (contact check fails); hijack check clean (no active/recent for-sale listing found for this address) | $3,600-$3,750 | 2026-12-13
 
@@ -582,3 +580,7 @@
 - 154 Merced Ave, 94127 (Forest Hill Extension) | over-budget | $9,995 | 2026-12-14
 - 3110 Ocean Ave, 94132 (Merced Manor/Parkmerced) | over-budget | $6,500 | 2026-12-14
 - 131 Bella Vista Way, 94127 (Miraloma Park) | over-budget | $6,250 | 2026-12-14
+
+## Rejected (added 2026-12-16)
+- 516 Natoma St, Unit 1, 94103 (SOMA) | below-market, no stated reason — $3,600 is ~40-47% below the SOMA 3BR comps tracked in this ledger, exceeding the 25%-below exclusion threshold with no stated reason; no named landlord/PM found; same building as the already-rejected 516 Natoma St Unit 3 ($4,100, same verdict, 2026-11-12) — different unit, same building/below-market pattern | $3,600 | 2026-12-16
+- 2236 15th Ave, 94116 (Parkside, via Key Opp PM spot-check) | over-budget | $8,500 | 2026-12-16
