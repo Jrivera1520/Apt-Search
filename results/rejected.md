@@ -584,3 +584,12 @@
 ## Rejected (added 2026-12-16)
 - 516 Natoma St, Unit 1, 94103 (SOMA) | below-market, no stated reason — $3,600 is ~40-47% below the SOMA 3BR comps tracked in this ledger, exceeding the 25%-below exclusion threshold with no stated reason; no named landlord/PM found; same building as the already-rejected 516 Natoma St Unit 3 ($4,100, same verdict, 2026-11-12) — different unit, same building/below-market pattern | $3,600 | 2026-12-16
 - 2236 15th Ave, 94116 (Parkside, via Key Opp PM spot-check) | over-budget | $8,500 | 2026-12-16
+
+## Watch (added 2026-12-17)
+- 710 Lombard St, 94133 (North Beach/Russian Hill border) | insufficient-data/likely-stale [SNIPPET-ONLY] — $3,250, 3bd (bath count not stated); single-source (Apartments.com only), page explicitly flags "Check Back Soon for Upcoming Availability" — not currently available | $3,250 (unconfirmed availability) | 2026-12-17
+- 2150 41st Ave, 94116 (Outer Parkside) | insufficient-data/likely-stale [SNIPPET-ONLY] — $3,900, 3bd/1ba SFH; single-source (Apartments.com), also flagged "Check Back Soon for Upcoming Availability" | $3,900 (unconfirmed availability) | 2026-12-17
+- 1219 43rd Ave, 94122 (Outer Sunset) | insufficient-data/bed-count-unconfirmed [SNIPPET-ONLY] — $3,995; bedroom count not stated in the listing itself (described only as "Edwardian single family home"); also flagged "Check Back Soon for Upcoming Availability" — bed-count unconfirmed + stale, do not promote | $3,995 (unconfirmed bed count/availability) | 2026-12-17
+- 2527 42nd Ave, 94116 (Outer Parkside) | insufficient-data/bed-count-unconfirmed [SNIPPET-ONLY] — $4,300 (at ceiling); bedroom count not given in the snippet — needs bed-count confirmation before evaluation | $4,300 (unconfirmed bed count) | 2026-12-17
+
+## Pruned (60-day, over-budget, 2026-12-17)
+- Removed 2 entries dated 2026-10-18, both plain over-budget verdicts, now exactly 60 days old and past the retention window: 226 10th Ave, Inner Richmond ($4,400); 445 Scott St #3, Lower Haight ($7,400). The 2026-10-19-dated entries are 59 days old today, not yet past the threshold — left for next run.
