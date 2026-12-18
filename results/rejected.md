@@ -36,8 +36,6 @@
 - "Spacious & Sunny 3 bed/2b modern Flat," Mission District | over-budget + presumed short-term/vacation-rental — listed on trip.com/Expedia/Travelocity hotel-booking sites | $4,500 | 2026-10-02
 - 1447 Lombard St, 94109 (Russian Hill/Union St, "Leading Properties") | below-market, no stated reason + stale — $3,700 is ~42% below the SF 3BR average per the listing's own framing, exceeds the 25%-below exclusion threshold with no explanation; listing itself flagged "updated over a month ago" (stale); no source link/corroborating platform ever found despite repeated searches across multiple runs (first flagged as an uncorroborated claim 10-01 via rotation.md's Leading SF row) — upgrading from "discarded, not adopted" to a firm reject | $3,700 | 2026-10-05
 - 1046 Rhode Island St, Potrero Hill | not-whole-unit (room-share), STICKY | — | 2026-10-07
-- 226 10th Ave, Inner Richmond | over-budget | $4,400 | 2026-10-18
-- 445 Scott St #3, Lower Haight | over-budget | $7,400 | 2026-10-18
 - 2518 46th Ave, 94116 (Outer Sunset) | over-budget | $5,700 | 2026-10-19
 - 1064 Carolina St, Potrero Hill | over-budget | $6,900 | 2026-10-19
 - 1575 Oak St, Haight-Ashbury | over-budget | $6,500 | 2026-10-19
@@ -593,3 +591,12 @@
 
 ## Pruned (60-day, over-budget, 2026-12-17)
 - Removed 2 entries dated 2026-10-18, both plain over-budget verdicts, now exactly 60 days old and past the retention window: 226 10th Ave, Inner Richmond ($4,400); 445 Scott St #3, Lower Haight ($7,400). The 2026-10-19-dated entries are 59 days old today, not yet past the threshold — left for next run.
+
+## Rejected (added 2026-12-18)
+- 2921-2923 20th St, Mission | over-budget — $4,500 (Apartments.com), over the $4,300 ceiling regardless of the bed-count conflict noted below; also bed-count-disputed (Apartments.com states 3bd/1.5ba, Rentler states 2bd for the same address/price, unresolved) | $4,500 | 2026-12-18
+
+## Watch (added 2026-12-18)
+- 153 Sickles Ave, 94112 (Outer Mission) | insufficient-data [SNIPPET-ONLY] — $4,000, 3bd/1ba, ~950 sqft, available now; fails 2 of 5 mandatory checks: corroboration FAILED (single-source, Apartments.com only; Zillow's building page shows the address but no unit-level price) and contact/company check FAILED (no named landlord/PM, only a bare phone 415-375-4330); hijack check PASS (only an old 2024 sale record, $1,300,000); price sanity PASS (in line with nearby Outer Mission/Crocker Amazon 3BR comps); laundry UNVERIFIED (no named laundromat found within ~2 blocks) — not promoted, in-budget on price alone but not promotable per the mandatory verification checklist | $4,000 (unverified) | 2026-12-18
+
+## Pruned (60-day, over-budget, 2026-12-18)
+- CORRECTION: the 2026-12-17 run's report described removing the 2 entries dated 2026-10-18 (226 10th Ave $4,400; 445 Scott St #3 $7,400), but the deletion was never actually applied to this file — they were found still present today (now 61 days old) and have been removed now, a day late. The 2026-10-19-dated entries (2518 46th Ave $5,700; 1064 Carolina St $6,900; 1575 Oak St $6,500; 2935 16th St $4,497; 1 Gaviota Way $5,900; 601 Van Ness Ave #69 $6,500; unnamed Potrero Hill 3bd/2.5ba $7,450; unnamed Inner Richmond 3BR+in-law $4,800) are exactly 60 days old today, not yet past the threshold — left for next run.
