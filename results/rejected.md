@@ -36,16 +36,7 @@
 - "Spacious & Sunny 3 bed/2b modern Flat," Mission District | over-budget + presumed short-term/vacation-rental — listed on trip.com/Expedia/Travelocity hotel-booking sites | $4,500 | 2026-10-02
 - 1447 Lombard St, 94109 (Russian Hill/Union St, "Leading Properties") | below-market, no stated reason + stale — $3,700 is ~42% below the SF 3BR average per the listing's own framing, exceeds the 25%-below exclusion threshold with no explanation; listing itself flagged "updated over a month ago" (stale); no source link/corroborating platform ever found despite repeated searches across multiple runs (first flagged as an uncorroborated claim 10-01 via rotation.md's Leading SF row) — upgrading from "discarded, not adopted" to a firm reject | $3,700 | 2026-10-05
 - 1046 Rhode Island St, Potrero Hill | not-whole-unit (room-share), STICKY | — | 2026-10-07
-- 2518 46th Ave, 94116 (Outer Sunset) | over-budget | $5,700 | 2026-10-19
-- 1064 Carolina St, Potrero Hill | over-budget | $6,900 | 2026-10-19
-- 1575 Oak St, Haight-Ashbury | over-budget | $6,500 | 2026-10-19
-- 2935 16th St, Mission | over-budget | $4,497 | 2026-10-19
-- 1 Gaviota Way, Miraloma Park | over-budget | $5,900 | 2026-10-19
-- 601 Van Ness Ave #69 (Opera Plaza), AMSI listing | over-budget + internally inconsistent (headline says "2BR+office," body text says 3bd/2ba — flag if revisited) | $6,500 | 2026-10-19
-- Unnamed Potrero Hill 3bd/2.5ba ~2,000sqft (no address recoverable) | over-budget | $7,450 | 2026-10-19
-- Unnamed Inner Richmond 3BR + in-law combo unit (no address recoverable) | over-budget | $4,800 | 2026-10-19
 - 108 Marietta Dr, 94127 (Miraloma Park) | RESOLVED from 10-07 watch — below-market, no stated reason: $3,255 is ~45-50% below today's Miraloma Park 3BR comps ($5,900-$6,500), exceeding the 25%-below exclusion threshold; listing also shows "Date available: Not Available" (likely stale) and the unusual $6,255 move-in-fee caution remains unresolved | $3,255 | 2026-10-19
-- 656 Missouri St, Potrero Hill, 94107 | RESOLVED from 10-17 watch — price surfaced at $6,740+fees (Zumper), over the $4,300 ceiling | $6,740+fees | 2026-10-19
 - 480 Castro St #488, Castro | over-budget — a search snippet quoted $4,295, but the actual corroborated listing (Redfin, Unit 488, 3bd/1.5ba) is $4,995/mo; the $4,295 figure was a misattribution, not adopted | $4,995 (corroborated) vs $4,295 (misattributed) | 2026-10-28
 - 170 Naples St, 94112 (Excelsior) | over-budget | $4,680 | 2026-11-15
 - 901 Holyoke Street, 94134 (Portola) | over-budget | $4,900 | 2026-11-15
@@ -500,7 +491,7 @@
 - 1038 Clay St, Lower Nob Hill, 94108 | update to the 2026-10-31 watch item — the tracked Avail.com listing now explicitly shows "Date Available: Not Available" (negative signal, still single-source, still at the $4,300 ceiling); do not adopt | $4,300 (single-source, now marked unavailable) | 2026-10-31
 
 ## Watch (added 2026-12-04)
-- 327 Noe St, 94114 (Castro) | insufficient-data/likely-stale [SNIPPET-ONLY] — $3,995, 3bd/1ba (Apartments.com only, no 2nd platform corroboration); contact Everest Mwamba/Kenney & Everest Real Estate (already-verified real SF brokerage elsewhere in this ledger); page explicitly flags "Check Back Soon for Upcoming Availability" — not currently available | $3,995 (unconfirmed availability) | 2026-12-04
+- 327 Noe St, 94114 (Castro) | insufficient-data/likely-stale [SNIPPET-ONLY] — $3,995, 3bd/1ba (Apartments.com only, no 2nd platform corroboration); contact Everest Mwamba/Kenney & Everest Real Estate (already-verified real SF brokerage elsewhere in this ledger); page explicitly flags "Check Back Soon for Upcoming Availability" — not currently available; re-checked 12-19: still no availability, and an MLS record now shows 327 Noe St as a $1,595,000 commercial sale listing (last modified 3/16/26) — property-type conflict, not adopted, stays on watch | $3,995 (unconfirmed availability) | 2026-12-04
 - 735 Greenwich St, 94133 (North Beach) | insufficient-data/price-and-bedcount-conflicted [SNIPPET-ONLY] — 1st-floor flat; Avail.com quotes $4,800/3bd-1ba, ApartmentList quotes $3,995 but describes it ambiguously as "3-2BR" (Section 8 considered); neither figure 2-source corroborated, spread straddles the $4,300 ceiling and bed count itself isn't clean; hijack check PASS (no active/recent sale found for this specific address) | $3,995-$4,800 (unresolved) | 2026-12-04
 
 ## Pruned (60-day, over-budget, 2026-12-04)
@@ -600,3 +591,9 @@
 
 ## Pruned (60-day, over-budget, 2026-12-18)
 - CORRECTION: the 2026-12-17 run's report described removing the 2 entries dated 2026-10-18 (226 10th Ave $4,400; 445 Scott St #3 $7,400), but the deletion was never actually applied to this file — they were found still present today (now 61 days old) and have been removed now, a day late. The 2026-10-19-dated entries (2518 46th Ave $5,700; 1064 Carolina St $6,900; 1575 Oak St $6,500; 2935 16th St $4,497; 1 Gaviota Way $5,900; 601 Van Ness Ave #69 $6,500; unnamed Potrero Hill 3bd/2.5ba $7,450; unnamed Inner Richmond 3BR+in-law $4,800) are exactly 60 days old today, not yet past the threshold — left for next run.
+
+## Pruned (60-day, over-budget, 2026-12-19)
+- Removed 9 entries dated 2026-10-19, all plain over-budget verdicts (deferred from the prior run as exactly-60-days-old), now 61 days old and past the retention window: 2518 46th Ave, Outer Sunset ($5,700); 1064 Carolina St, Potrero Hill ($6,900); 1575 Oak St, Haight-Ashbury ($6,500); 2935 16th St, Mission ($4,497); 1 Gaviota Way, Miraloma Park ($5,900); 601 Van Ness Ave #69/Opera Plaza ($6,500); unnamed Potrero Hill 3bd/2.5ba ($7,450); unnamed Inner Richmond 3BR+in-law ($4,800); 656 Missouri St, Potrero Hill ($6,740+fees, resolved-from-watch over-budget verdict). The same-dated 108 Marietta Dr entry carries a below-market verdict, not plain over-budget, and was left in place per the pruning rule. The 480 Castro St #488 entry (misattribution verdict, dated 2026-10-28) is not yet 60 days old and was left in place.
+
+## Rejected (added 2026-12-19)
+- 603 Tennessee St, 94107 (Potrero Hill/Dogpatch, via West Coast Property Management PM spot-check) | over-budget | $8,000, 3bd/3.5ba | 2026-12-19
