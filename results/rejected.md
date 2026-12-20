@@ -597,3 +597,6 @@
 
 ## Rejected (added 2026-12-19)
 - 603 Tennessee St, 94107 (Potrero Hill/Dogpatch, via West Coast Property Management PM spot-check) | over-budget | $8,000, 3bd/3.5ba | 2026-12-19
+
+## Pruned (60-day, over-budget, 2026-12-20)
+- Checked for entries past the 60-day window: the oldest remaining dated entry is 40 Valdez Ave, St. Francis Wood ($4,950, 2026-10-21), which is exactly 60 days old today — not yet past the threshold, left for next run. Nothing pruned today.
