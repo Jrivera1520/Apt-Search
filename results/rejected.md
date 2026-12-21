@@ -225,7 +225,6 @@
 - 20 Naylor St, 94112 (Crocker Amazon) | stale — showing dates recovered from 2021; not a live listing, do not re-add unless a fresh dated listing surfaces | $4,000 (stale, 2021) | 2026-12-07
 
 ## Rejected (added 2026-10-21)
-- 40 Valdez Ave, St. Francis Wood, 94127 | over-budget | $4,950 | 2026-10-21
 
 ## Rejected (added 2026-12-11)
 - 39 Bruton St (Isle House), 94130 (Treasure Island) | over-budget — RESOLVED from the 2026-12-07 watch item: RentCafe's own Isle House page states the 3-bedroom floorplan rents at $7,635/mo, well over the ceiling (the building's studio-3BR range was masking this) | $7,635 | 2026-12-11
@@ -243,10 +242,6 @@
 
 ## Watch (added 2026-12-09)
 - 852 Niagara Ave, 94112 (Ingleside) | insufficient-data/bed-count-ambiguous — $3,295, Apartments.com tags "3bd/1ba/988sqft" but the listing's own description reads "two large bedrooms plus one bonus room," same bed-count-ambiguity pattern as other already-rejected "bonus room" listings; single-source, no named landlord/PM (bare phone 628-241-0279 only) | $3,295 (unconfirmed bed count) | 2026-12-09
-- 133 Granville Way, St. Francis Wood, 94127 | over-budget (different unit/street number from the already-rejected 174 Granville Way) | $7,500 | 2026-10-21
-- 141 Juanita Way, St. Francis Wood, 94127 | over-budget | $6,100 | 2026-10-21
-- 491 Madrid St, Sunnyside, 94112 | wrong-bed-count (4BR not 3BR) + over-budget | $7,200 | 2026-10-21
-- 3051 San Bruno Ave #201, 94134 (Portola) | over-budget | $4,900 | 2026-10-21
 
 ## Rejected (added 2026-10-22)
 - 1685 Sutter St, 94115 (Lower Pacific Heights/Japantown edge) | over-budget | $5,000 | 2026-10-22
@@ -600,3 +595,15 @@
 
 ## Pruned (60-day, over-budget, 2026-12-20)
 - Checked for entries past the 60-day window: the oldest remaining dated entry is 40 Valdez Ave, St. Francis Wood ($4,950, 2026-10-21), which is exactly 60 days old today — not yet past the threshold, left for next run. Nothing pruned today.
+
+## Rejected (added 2026-12-21)
+- 1563 21st Ave, Outer Sunset, 94122 | over-budget | $5,100 | 2026-12-21 [SNIPPET-ONLY]
+- 4287 26th St, Noe Valley, 94131 | over-budget | $5,799 | 2026-12-21 [SNIPPET-ONLY]
+- 152 Clipper St, Noe Valley, 94131 | over-budget | $7,950 | 2026-12-21 [SNIPPET-ONLY]
+- 969 Fell St, NOPA/Hayes Valley, 94117 (via Mosser PM spot-check) | over-budget | $7,645 | 2026-12-21 [SNIPPET-ONLY]
+
+## Watch (added 2026-12-21, rechecked)
+- 350 Brunswick St, 237 Paris St, 626 Persia Ave, 682 Geneva Ave, 153 Sickles Ave, 65 Waterville St — all rechecked, no promotions/resolutions; same insufficient-data verdicts persist (see each item's original entry for detail)
+
+## Pruned (60-day, over-budget, 2026-12-21)
+- Removed 5 entries dated 2026-10-21, all plain over-budget verdicts (one with a secondary wrong-bed-count note, over-budget controlling), now 61 days old and past the 60-day retention window: 40 Valdez Ave, St. Francis Wood ($4,950); 133 Granville Way, St. Francis Wood ($7,500); 141 Juanita Way, St. Francis Wood ($6,100); 491 Madrid St, Sunnyside ($7,200, wrong-bed-count noted); 3051 San Bruno Ave #201, Portola ($4,900). The 2026-10-22-dated entries (1685 Sutter St $5,000; 1302 Divisadero St $8,000; Vara Apartments $4,463) are exactly 60 days old today, not yet past the threshold — left for next run.
