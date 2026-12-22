@@ -607,3 +607,19 @@
 
 ## Pruned (60-day, over-budget, 2026-12-21)
 - Removed 5 entries dated 2026-10-21, all plain over-budget verdicts (one with a secondary wrong-bed-count note, over-budget controlling), now 61 days old and past the 60-day retention window: 40 Valdez Ave, St. Francis Wood ($4,950); 133 Granville Way, St. Francis Wood ($7,500); 141 Juanita Way, St. Francis Wood ($6,100); 491 Madrid St, Sunnyside ($7,200, wrong-bed-count noted); 3051 San Bruno Ave #201, Portola ($4,900). The 2026-10-22-dated entries (1685 Sutter St $5,000; 1302 Divisadero St $8,000; Vara Apartments $4,463) are exactly 60 days old today, not yet past the threshold — left for next run.
+
+## Rejected (added 2026-12-22)
+- 151 Shawnee Ave, 94112 (Mission Terrace) | over-budget — RESOLVED from the 2026-12-05 watch item: Apartments.com now confirms $5,500/mo, 3bd/2ba, available now, resolving the prior price/bed-count conflict ($4,000 vs $5,500 across sources); the earlier noted county/MLS sale-status conflict is a caution, not an adopted hijack signal — over budget regardless | $5,500 | 2026-12-22
+
+## Watch (added 2026-12-22, rechecked)
+- 350 Brunswick St, 94112 | insufficient-data — $4,000, still single-source (Apartments.com), still "Check Back Soon for Upcoming Availability" — no change, stays on watch | $4,000 (single-source, unconfirmed availability) | 2026-12-22
+- 682 Geneva Ave, 94112 | insufficient-data — $4,250, still single-source only, now shows "available now" — corroboration still fails, stays on watch | $4,250 (single-source) | 2026-12-22
+- 626 Persia Ave, 94112 | insufficient-data — $4,000, still effectively single-source (ApartmentList shows no price) — stays on watch | $4,000 (weak corroboration) | 2026-12-22
+- 237 Paris St, 94112 | insufficient-data — bed count now confirmed 3bd/2ba, but still single-source (Apartments.com) + "no availability to view" — stays on watch | $4,000 (single-source, now bed-count-confirmed) | 2026-12-22
+- 65 Waterville St, 94124 | insufficient-data/likely-stale — only a stale Mar-2024 Trulia snapshot ($3,950) resurfaced, nothing fresher — stays on watch, persistently stale | $3,950 (single-source, stale) | 2026-12-22
+
+## Rejected (added 2026-12-22, PM spot-check)
+- 214 Cotter St, 94112 (Cayuga Terrace, via GoFiveStarPM PM spot-check) | over-budget | $5,295 (bath count disputed 2ba vs 1ba) | 2026-12-22
+
+## Pruned (60-day, over-budget, 2026-12-22)
+- Removed 3 entries dated 2026-10-22, all plain over-budget verdicts, now 61 days old and past the 60-day retention window: 1685 Sutter St, Lower Pacific Heights/Japantown edge ($5,000); 1302 Divisadero St, Western Addition ($8,000); Vara Apartments, 1600 15th St, Mission/SOMA border ($4,463). The same-dated "Lombard Street & Buchanan Street" watch item (bed-count-ambiguous) is not a plain over-budget verdict and was left in place.
