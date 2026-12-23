@@ -621,5 +621,27 @@
 ## Rejected (added 2026-12-22, PM spot-check)
 - 214 Cotter St, 94112 (Cayuga Terrace, via GoFiveStarPM PM spot-check) | over-budget | $5,295 (bath count disputed 2ba vs 1ba) | 2026-12-22
 
+## Rejected (added 2026-12-23)
+- Folsom & Rausch St, SOMA (via J. Wavro Associates PM spot-check) | over-budget — RESOLVED from the long-standing unpriced J. Wavro lead: top-floor 3bd/2ba condo, price now isolated at $4,995/mo, 12-month term, agent William Biermann (415-923-6900) | $4,995 | 2026-12-23
+- 60 Leavenworth St, 94102 (Civic Center/UN Plaza) | over-budget | $4,395 | 2026-12-23
+- 25 Merced Ave, 94127 (Merced Heights/Merced Manor) | over-budget | $5,750 | 2026-12-23
+- 2975 25th Avenue, 94132 (Merced Manor/Stonestown) | over-budget | $4,990 | 2026-12-23
+- 15 Garfield St, 94132 (Merced Heights) | over-budget — conflicting availability signals, may already be re-leased | $4,800 | 2026-12-23
+- 826 Duncan St, 94131 (Diamond Heights) | over-budget | $7,750 | 2026-12-23
+- 92 Malta Dr Unit 92, 94131 (Diamond Heights) | over-budget | $6,175 | 2026-12-23
+- 724 Teresita Blvd, 94127 (Miraloma Park) | over-budget — RESOLVED from the 2026-10-15 watch item ("no rent price recoverable") | $8,000 | 2026-12-23
+- 948 Lake St Unit 948A, 94121 (Lake Street) | over-budget | $5,600 | 2026-12-23
+- 128 Parker Ave Unit 1, 94118 (Jordan Park) | over-budget — RESOLVED from the 2026-11-25 watch item ("no rent price recoverable") | $6,995 | 2026-12-23
+
+## Watch (added 2026-12-23)
+- 218-220 Balboa St (Unit 220), 94118 (Inner/Central Richmond) | insufficient-data [SNIPPET-ONLY] — $4,000, 3bd/1ba/1,095sqft, 4-unit building; single-source (Apartments.com only), no named contact for the rental (only a ~2.5yr-old sales-agent name on an unrelated building-sale listing, not a hijack signal per the old-sale rule); price sanity PASS (in line with this ledger's Richmond 3BR comps) | $4,000 (single-source) | 2026-12-23
+- 2062 22nd Ave, 94116/94122 border (Central Sunset) | insufficient-data/likely-stale — price-conflicted $4,000 (Apartments.com) vs $4,500 (Rentler/Rentable), straddling the ceiling; Rentler's own availability date (12/10/2025) is over a year stale, suggesting already leased | $4,000-$4,500 (unresolved, likely stale) | 2026-12-23
+- 1117 Lincoln Way, 94122 (Outer Sunset) | insufficient-data/likely-stale [SNIPPET-ONLY] — $4,200, 3bd/1.5ba/1,800sqft; single-source (Apartments.com), "Check Back Soon for Upcoming Availability," no named contact | $4,200 (single-source, stale) | 2026-12-23
+- 2251 46th Ave, 94116 (Sunset/Parkside) | insufficient-data/likely-stale [SNIPPET-ONLY] — $3,795, 3bd/1ba/1,150sqft; single-source, "2 Weeks Ago"/"Check Back Soon" staleness tags; a PropertyShark record shows a property sale closing 2026-07-16 (~5 months ago), possible ownership change behind the stale listing | $3,795 (single-source, stale, possible ownership change) | 2026-12-23
+- 909 Balboa St, 94118 (Richmond) | insufficient-data/bed-count-unconfirmed — $3,900 total, but no bed/bath count stated in the only source found (Apartments.com, "Check Back Soon") — cannot confirm this is even a 3BR | $3,900 (unconfirmed bed count) | 2026-12-23
+- 1707 Balboa St, 94121 (Outer Richmond) | insufficient-data/stale — $3,575, 3bd/1ba; single-source, page currently shows no open units | $3,575 (single-source, stale) | 2026-12-23
+- 3561 Jackson St, 94115 (Presidio Heights) | insufficient-data — 3bd/2ba/1,200sqft confirmed to exist (Apartments.com) but no rent price recoverable despite search; "Check Back Soon" | unknown | 2026-12-23
+- 617 Ellis St, 94109 (Tenderloin/Civic Center border) | insufficient-data — 3bd/1ba condo confirmed (Apartments.com) but no price recoverable, "Check Back Soon" | unknown | 2026-12-23
+
 ## Pruned (60-day, over-budget, 2026-12-22)
 - Removed 3 entries dated 2026-10-22, all plain over-budget verdicts, now 61 days old and past the 60-day retention window: 1685 Sutter St, Lower Pacific Heights/Japantown edge ($5,000); 1302 Divisadero St, Western Addition ($8,000); Vara Apartments, 1600 15th St, Mission/SOMA border ($4,463). The same-dated "Lombard Street & Buchanan Street" watch item (bed-count-ambiguous) is not a plain over-budget verdict and was left in place.
