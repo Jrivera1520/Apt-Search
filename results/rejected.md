@@ -244,10 +244,6 @@
 - 852 Niagara Ave, 94112 (Ingleside) | insufficient-data/bed-count-ambiguous — $3,295, Apartments.com tags "3bd/1ba/988sqft" but the listing's own description reads "two large bedrooms plus one bonus room," same bed-count-ambiguity pattern as other already-rejected "bonus room" listings; single-source, no named landlord/PM (bare phone 628-241-0279 only) | $3,295 (unconfirmed bed count) | 2026-12-09
 
 ## Rejected (added 2026-10-22)
-- 1685 Sutter St, 94115 (Lower Pacific Heights/Japantown edge) | over-budget | $5,000 | 2026-10-22
-- 1302 Divisadero St, 94115 (Western Addition) | over-budget | $8,000 | 2026-10-22
-- Vara Apartments, 1600 15th St, 94103 (Mission/SOMA border) | over-budget | $4,463 | 2026-10-22
-
 ## Watch (added 2026-10-22)
 - "Lombard Street & Buchanan Street," Marina, 94123 | insufficient-data/bed-count-ambiguous — $4,150, listing describes it as "a 2 bedroom with a dining room that can be used as 3rd bedroom" — not a confirmed 3BR; no street number recoverable either | $4,150 (unconfirmed bed count) | 2026-10-22
 
@@ -645,3 +641,20 @@
 
 ## Pruned (60-day, over-budget, 2026-12-22)
 - Removed 3 entries dated 2026-10-22, all plain over-budget verdicts, now 61 days old and past the 60-day retention window: 1685 Sutter St, Lower Pacific Heights/Japantown edge ($5,000); 1302 Divisadero St, Western Addition ($8,000); Vara Apartments, 1600 15th St, Mission/SOMA border ($4,463). The same-dated "Lombard Street & Buchanan Street" watch item (bed-count-ambiguous) is not a plain over-budget verdict and was left in place.
+
+## Rejected (added 2026-12-24)
+- 391 Gambier St, 94134 (Portola/Silver Terrace) | over-budget — sources disagree ($4,750 Apartments.com / $4,850 Northeastern aggregator / $4,980 ForRent), all over the $4,300 ceiling regardless of which figure governs | $4,750-$4,980 | 2026-12-24
+- 736 San Jose Avenue, 94110 (Mission/Glen Park/Noe Valley border) | over-budget — Craigslist 3bd/1ba, $5,995/mo, annual lease + one-time broker's fee; very similar to the already-rejected 730 San Jose Ave ($5,995, 2026-11-24), possibly a house-number transcription variance of the same listing, but over budget either way | $5,995 | 2026-12-24
+- 1255 Columbus Ave Unit 201, 94133 (Russian Hill, via Golden Gate Properties/g2properties.com PM spot-check) | over-budget | $6,450, 3bd/2ba/1,668sqft | 2026-12-24
+- 1255 Columbus Ave Unit 404, 94133 (Russian Hill, via Golden Gate Properties/g2properties.com PM spot-check) | over-budget | $5,950, 3bd/2ba/1,237sqft | 2026-12-24
+
+## Watch (added 2026-12-24)
+- "3008 Clay St" $2,550/3bd, Presidio Heights | insufficient-data/likely misattribution — no listing source actually shows this address at this price; closest real match (3008A Clay St) shows "Check Back Soon for Upcoming Availability" with no price; the $2,550 figure is far below any plausible Clay St comp — same search-summary-misattribution pattern as 3386 Market St/1249 Kearny St/2936 Cesar Chavez St | $2,550 (unconfirmed, likely misattributed) | 2026-12-24
+
+## Watch (added 2026-12-24, rechecked)
+- 350 Brunswick St, 682 Geneva Ave, 237 Paris St, 65 Waterville St, 218-220 Balboa St (Unit 220) — all rechecked, no promotions/resolutions; same insufficient-data verdicts persist (see each item's original entry for detail)
+- 626 Persia Ave, 94112 | insufficient-data, new wrinkle — Apartments.com now explicitly flags "Check Back Soon for Upcoming Availability" (not actually available) alongside a separate ApartmentList page for "626 Persia St" (street-suffix mismatch, same address) saying "available now" with no price; still only weak/single corroboration — stays on watch | $4,000 (weak corroboration, availability conflict) | 2026-12-24
+- 179 Arleta Ave, 94134 | rechecked, unchanged — still only a Zumper neighborhood-comp reference page, no actual priced listing behind it | unknown (stale, no active listing) | 2026-12-24
+
+## Pruned (60-day, over-budget, 2026-12-24)
+- CORRECTION: the 2026-12-22 run's log above claimed removing 3 entries dated 2026-10-22 (1685 Sutter St $5,000; 1302 Divisadero St $8,000; Vara Apartments $4,463), but the deletion was never actually applied to this file — they were found still present today (now 63 days old) and have been removed now, two days late. No further plain-over-budget entries dated on/before 2026-10-25 (today's 60-day cutoff) remain in the file; the next-oldest plain over-budget entries are dated 2026-10-29/2026-10-31, not yet due.
