@@ -127,9 +127,6 @@
 - 2010A Lombard St, 94123 (Marina) | insufficient-data — only found framed as "58% less than Marina 3BR average ($9,500 median)," no actual dollar figure recoverable | unknown (implied below-market) | 2026-10-02
 - 1240 Sanchez Street, 94114 (Noe Valley) | insufficient-data — 3BR, hardwood, laundry, private deck, no price recoverable | unknown | 2026-10-02
 - Unnamed Inner Sunset "new building 3BR/2BA, in-unit W/D, steps from Golden Gate Park" | insufficient-data — no address or price recoverable | unknown | 2026-10-02
-- 1339 23rd Ave, Sunset | over-budget | $5,200 | 2026-10-20
-- 15 Garfield St, Ingleside Heights | over-budget + wrong-bed-count (4BR not 3BR) | $4,800 | 2026-10-20
-
 ## Watch (re-check price/status each run; promote if it enters range)
 - 200 Willard St N, Lone Mountain | insufficient-data/likely-stale — a Time Out "best affordable" roundup quoted $3,960, but the article's year is not shown and comparable Lone Mountain 3BRs run $4,495-$5,299 per other sources; too likely stale to adopt without a dated corroborating source | $3,960 (unconfirmed, likely stale) | 2026-10-28
 - Unaddressed Haight-Ashbury 3bd/2ba, PadMapper snippet | insufficient-data — no street address recoverable despite a follow-up search | $3,690 (unconfirmed, no address) | 2026-10-28
@@ -658,3 +655,16 @@
 
 ## Pruned (60-day, over-budget, 2026-12-24)
 - CORRECTION: the 2026-12-22 run's log above claimed removing 3 entries dated 2026-10-22 (1685 Sutter St $5,000; 1302 Divisadero St $8,000; Vara Apartments $4,463), but the deletion was never actually applied to this file — they were found still present today (now 63 days old) and have been removed now, two days late. No further plain-over-budget entries dated on/before 2026-10-25 (today's 60-day cutoff) remain in the file; the next-oldest plain over-budget entries are dated 2026-10-29/2026-10-31, not yet due.
+
+## Rejected (added 2026-12-25)
+- 150 Font Blvd, 94132 (Ingleside/SFSU, Craigslist) | over-budget | $5,065, 3bd/1ba, 1,411sqft | 2026-12-25
+- 2280 Sutter St, 94115 (Lower Pacific Heights) | over-budget | $4,800, 3bd/2ba | 2026-12-25
+- 741 Greenwich St, 94133 (North Beach, 2nd-floor flat) | over-budget — resolves part of the 2026-12-04 watch item on this block: this specific unit prices at $4,495/3bd-1ba, Section 8 considered; the neighboring 735 Greenwich St unit independently confirms $4,800/3bd-1ba via Avail — both figures on this block are now over the $4,300 ceiling regardless of the ApartmentList "3-2BR" $3,995 figure, which stays unresolved/unadopted (bed count ambiguous, no 2nd source) | $4,495-$4,800 | 2026-12-25
+- 1085 Clay St, 94108 (Nob Hill, via Key Opp PM spot-check) | over-budget | $7,495, 3bd/2ba/1,506sqft | 2026-12-25
+
+## Watch (added 2026-12-25)
+- 856 42nd Ave, 94121 (Outer Richmond) | note — a single-source $3,395 figure surfaced attributed to this address via a general discovery search, but a dedicated follow-up found no corroboration for it anywhere; every current source (Rentler, Apartments.com, Redfin) instead agrees on $4,550-$4,650/3bd-2ba, over the $4,300 ceiling; the $3,395 figure discredited per the price-disagreement rule (single-source low outlier), not adopted — stays over budget | $4,550-$4,650 (governing) vs $3,395 (discredited single-source) | 2026-12-25
+- 3050 California St, Unit C, 94115 (Pacific Heights) | insufficient-data — resolves nothing from the 2026-11-29 watch item; still no bed-count-confirmed price found for a 3BR unit at this address, only a no-bed-count $3,095 building page ("Check Back Soon") | $3,095 (unconfirmed bed count) | 2026-12-25
+
+## Pruned (60-day, over-budget, 2026-12-25)
+- CORRECTION: 2 entries dated 2026-10-20 (1339 23rd Ave, Sunset, $5,200; 15 Garfield St, Ingleside Heights, $4,800 over-budget+wrong-bed-count) were overlooked by every pruning pass since — found still present today at 66 days old, well past the 60-day window, and removed now. No further plain-over-budget entries dated on/before 2026-10-26 remain; the next-oldest are dated 2026-10-29/2026-10-31, not yet due.
