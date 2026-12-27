@@ -469,6 +469,15 @@
 - 4042 22nd St, 94114 (Noe Valley/Mission border) | not-a-3BR-match/likely misattribution — aggregator shows only studio/1BR units ($2,000-$2,300) at this address plus one unexplained $3,764 figure with no bed count stated; same search-summary-misattribution pattern as 3386 Market St/1249 Kearny St — no real 3BR found at this address | $3,764 (unconfirmed, likely misattributed) | 2026-12-01
 - 1540 Howard St, 94103 (SOMA) | below-market, no stated reason, STICKY (near-duplicate of the already-rejected 1538 Howard St) — identical price/beds/baths/terms ($3,500/3bd/1ba, Apartments.com) one house number off from 1538 Howard St, already rejected 2026-10-29 for the same below-market-no-reason verdict; treat as the same listing/building, same verdict applies | $3,500 | 2026-12-01
 
+## Rejected (added 2026-12-27)
+- 674 Haight St #3, 94117 (Lower Haight) | over-budget | $5,795 | 2026-12-27
+- 1080 Francisco St, 94109 (Russian Hill/North Beach) | over-budget | $4,750 | 2026-12-27
+- 1612 Hyde St, 94109 (Russian Hill) | over-budget | $5,100 | 2026-12-27
+- 2629 Lombard St, 94123 (Cow Hollow) | over-budget | $11,600 | 2026-12-27
+- Avalon Dogpatch, 800 Indiana St, 94107 (Dogpatch) | over-budget (managed community) | $7,650-$8,215 | 2026-12-27
+- 1890 Broadway, 94109 (Pacific Heights) | over-budget | $9,500 | 2026-12-27
+- 2235 Laguna St, 94115 (Pacific Heights) | over-budget | $11,750 | 2026-12-27
+
 ## Rejected (added 2026-12-02)
 - 1010 Washington St, 94108 (Nob Hill/Chinatown) | over-budget — two sources disagree ($4,495 ShowMojo/Diggz vs $5,000 Rentler/Diggz, both dated 2024-2025 and possibly stale), but even the low figure exceeds the ceiling | $4,495-$5,000 | 2026-12-02
 
@@ -476,7 +485,17 @@
 - 821 Cole St, 94117 (Cole Valley) | insufficient-data — $3,995, 3bd/1ba condo (Apartments.com only, no 2nd platform corroboration, no named landlord/PM found); page flagged "no upcoming availability" (possibly stale) | $3,995 (single-source) | 2026-12-02
 - 1255 16th Ave, Unit 3, 94122 (Inner Sunset) | insufficient-data/bed-count-unconfirmed — $3,380 total monthly price (Apartments.com), bedroom count not stated in the listing; page shows "Check Back Soon for Upcoming Availability" — do not adopt as a 3BR until bed count is confirmed | $3,380 (unconfirmed bed count/availability) | 2026-12-02
 - 154 Thrift St, 94112 (Oceanview) | insufficient-data/likely-stale — $3,800 total monthly price, 3bd/1ba house w/ washer-dryer + home office (Apartments.com only, no 2nd platform corroboration, no named landlord/PM found); page shows "Check Back Soon for Upcoming Availability" — not currently available | $3,800 (unconfirmed availability) | 2026-12-02
-- 1038 Clay St, Lower Nob Hill, 94108 | update to the 2026-10-31 watch item — the tracked Avail.com listing now explicitly shows "Date Available: Not Available" (negative signal, still single-source, still at the $4,300 ceiling); do not adopt | $4,300 (single-source, now marked unavailable) | 2026-10-31
+- 1038 Clay St, Lower Nob Hill, 94108 | update to the 2026-10-31 watch item — the tracked Avail.com listing now explicitly shows "Date Available: Not Available" (negative signal, still single-source, still at the $4,300 ceiling); do not adopt; re-checked 12-27: still $4,300, still flagged Not Available, unchanged | $4,300 (single-source, now marked unavailable) | 2026-10-31
+
+## Watch (added 2026-12-27)
+- 656 Missouri St, 94107 (Potrero Hill/Dogpatch border) | insufficient-data — 3bd/2ba condo w/ bay views, rooftop deck, parking; a $6,740 deposit figure surfaced but no monthly rent recoverable, likely over-budget given the deposit size but unconfirmed | unknown | 2026-12-27
+
+## Watch (added 2026-12-27, rechecked)
+- 159 Wool St, 94110 — rechecked, unchanged: still no price recoverable anywhere
+- 3189 Mission St, 94110 — rechecked, unchanged: still $4,250, single-source, bed count still unconfirmed
+- 626 Persia Ave, 94112 — rechecked, unchanged: still $4,000, Apartments.com again flags "Check Back Soon" (not available); corroboration still weak
+- 237 Paris St, 94112 — rechecked, unchanged: still $4,000, 3bd/2ba, still single-source/"Check Back Soon"
+- 65 Waterville St, 94124 — rechecked, unchanged: same stale March-2024 Trulia snapshot, no fresher source found
 
 ## Watch (added 2026-12-04)
 - 327 Noe St, 94114 (Castro) | insufficient-data/likely-stale [SNIPPET-ONLY] — $3,995, 3bd/1ba (Apartments.com only, no 2nd platform corroboration); contact Everest Mwamba/Kenney & Everest Real Estate (already-verified real SF brokerage elsewhere in this ledger); page explicitly flags "Check Back Soon for Upcoming Availability" — not currently available; re-checked 12-19: still no availability, and an MLS record now shows 327 Noe St as a $1,595,000 commercial sale listing (last modified 3/16/26) — property-type conflict, not adopted, stays on watch | $3,995 (unconfirmed availability) | 2026-12-04
