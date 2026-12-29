@@ -257,10 +257,6 @@
 ## Rejected (added 2026-10-29)
 - 23 Boardman Pl, 94103 (SOMA) | below-market, no stated reason — $3,800-$3,955 (Zillow/Apartments.com, Unit BP23B / Unit F) is ~42-48% below the SOMA 3BR median (~$6,816-$7,495 per prior corroborated SOMA comps in this ledger), exceeding the 25%-below exclusion threshold with no stated reason; building also carries a studio at $1,500 and a ground-floor commercial space, an unusual mix; no named landlord/PM found | $3,800-$3,955 | 2026-10-29
 - 1538 Howard St, 94103 (SOMA) | below-market, no stated reason + stale — $3,500/3bd/1ba (Apartments.com) is ~37-38% below the SOMA 3BR average (~$5,549-$5,670), exceeding the 25%-below threshold with no stated reason; listing also shows "Check Back Soon for Upcoming Availability," no current availability confirmed | $3,500 | 2026-10-29
-- 1100 Gough St (Carillon Tower), 94109 (Cathedral Hill/Lower Pacific Heights) | over-budget | $4,495-$4,500 | 2026-10-29
-- 425 39th Avenue, 94121 (Outer Richmond) | over-budget | $4,950 | 2026-10-29
-- 2401 32nd Ave, 94116 (Parkside) | over-budget | $6,700 | 2026-10-29
-
 ## Watch (added 2026-10-29)
 - 135 Valencia St, 94103 (SOMA/Mid-Market) | insufficient-data/bed-count-ambiguous — a large multi-unit building with wildly conflicting reports (Unit A407 $5,795/3bd-1.5ba over ceiling; Unit 102A $3,600 with no bed count stated; Unit A401 confirmed 2bd+loft, not 3bd); no clean, corroborated 3BR under the $4,300 ceiling found this pass | $3,600 (unconfirmed bed count) | 2026-10-29
 
@@ -706,3 +702,15 @@
 
 ## PM-site spot-check note (2026-12-28)
 - West Coast Property Management, Brick + Timber, and BanCal all failed direct fetch (DNS ENOTFOUND, network-allowlist gap, not bot-walls); search fallback used. WCPM: luxury-only confirmed, 2 SF 3BRs found (831-833 24th Ave $6,295 — matches the already-tracked 831 24th Ave reject; 603 Tennessee St $8,000 — already tracked), both over ceiling. Brick + Timber: 2 SF 3BR units found (1633 Washington St, 2363 Van Ness Ave) but both list "ask for pricing" — no confirmed in-budget unit, status unchanged. BanCal: found 123-129 Beulah St "available now" at $3,895/Unit 123 — this matches the existing seen.md row that was flipped to gone on 2026-11-23; REACTIVATED in seen.md per the standing "reactivate on any fresh sighting" instruction (see seen.md).
+
+## Rejected (added 2026-12-29, PM spot-check)
+- Unnamed Noe Valley 3bd/2ba ~1,870 sqft (via Amsires PM spot-check) | over-budget | $12,000 | 2026-12-29
+
+## Discovery-sweep note (2026-12-29)
+- Discovery-sweep agent covered Bayview/Hunters Point/Silver Terrace/Portola/Excelsior/Crocker Amazon/Visitacion Valley/Ingleside/Oceanview/Merced Heights/Lakeshore/Mission Terrace, plus Castro/Eureka Valley/Noe Valley/Duboce Triangle/Haight-Ashbury/Cole Valley/Lower Haight, plus general aggregator site: queries. One candidate it flagged (23 Boardman Pl, $3,800-$3,955) is already a sticky below-market reject (2026-10-29, see above) — not new. Two discarded leads (360 Chester Ave $3,300, address-error watch item since 2026-10-11; 1646 Yosemite Ave $4,000-$4,200, bed-count-conflicted watch item since 2026-09-02) are also already known. Zero genuinely new candidates this run.
+
+## PM-site spot-check note (2026-12-29)
+- Amsires, HSM, and Gateway Management spot-checked (3 stalest non-dead rotation.md rows). Amsires: unchanged "ok", 1 new luxury-tier lead (Noe Valley $12,000, logged above). HSM: unchanged "0-inventory" — firm confirmed real (HOA-focused, 600 Haight St) but no rental listing of any kind found. Gateway Management: unchanged "no-3br" — firm confirmed to exist but no attributable inventory found. No in-budget inventory at any of the 3.
+
+## Pruned (60-day, over-budget, 2026-12-29)
+- Removed 3 entries dated 2026-10-29, all plain over-budget verdicts, now 61 days old and past the 60-day retention window: 1100 Gough St (Carillon Tower), Cathedral Hill/Lower Pacific Heights ($4,495-$4,500); 425 39th Avenue, Outer Richmond ($4,950); 2401 32nd Ave, Parkside ($6,700). The same-dated below-market entries (23 Boardman Pl, 1538 Howard St) and the insufficient-data entry (135 Valencia St) are not plain over-budget verdicts and were left in place per the pruning rule. The 2026-10-30-dated entries (338 11th Ave #3, 3125 Noriega St, 516 Natoma St Unit 3 — insufficient-data; 3301 Mission St #301 — over-budget) are exactly 60 days old today, not yet past the threshold — left for next run.
