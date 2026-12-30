@@ -167,7 +167,6 @@
 - 516 Natoma St Unit 3, 94103 (SOMA) | insufficient-data — $4,100/mo, 3bd/2ba, 1,200 sqft condo (Apartments.com); single-source only, no 2nd platform corroboration, no named landlord/PM found, listed availability date unclear (Jun 1, year unstated) | $4,100 (single-source) | 2026-10-30
 
 ## Rejected (added 2026-10-30)
-- 3301 Mission St #301, 94110 (Bernal Heights/Mission border) | over-budget | $4,400 | 2026-10-30
 - Windsor at Dogpatch, 2660 3rd St | insufficient-data — managed community, studio-3BR range quoted $4,017-$7,379, not unit-specific/dated; needs a direct 3BR floorplan price | unknown | 2026-10-03
 - The Martin Apartments, 2051 3rd St, Dogpatch | insufficient-data — has 3BR homes per Greystar, no price isolated | unknown | 2026-10-03
 
@@ -261,20 +260,7 @@
 - 135 Valencia St, 94103 (SOMA/Mid-Market) | insufficient-data/bed-count-ambiguous — a large multi-unit building with wildly conflicting reports (Unit A407 $5,795/3bd-1.5ba over ceiling; Unit 102A $3,600 with no bed count stated; Unit A401 confirmed 2bd+loft, not 3bd); no clean, corroborated 3BR under the $4,300 ceiling found this pass | $3,600 (unconfirmed bed count) | 2026-10-29
 
 ## Rejected (added 2026-10-31)
-- 198 Andover St, Bernal Heights, 94110 | over-budget | $4,500 | 2026-10-31
-- 360 Baltimore Way, Crocker Amazon, 94112 | over-budget | $4,800 | 2026-10-31
-- 150 Cole St, NOPA/Cole Valley, 94117 | over-budget | $4,950 | 2026-10-31
-- 643 Cole St, Cole Valley, 94117 | over-budget — availability date (May 2026) already past, likely stale too | $5,245 | 2026-10-31
-- 1465 Waller St, Haight-Ashbury, 94117 | over-budget | $7,700 | 2026-10-31
-- 1345 Cole St, Cole Valley, 94117 | over-budget | $6,500 | 2026-10-31
-- 119 Downey St, Cole Valley/Haight, 94117 | over-budget | $7,950 | 2026-10-31
-- 305 Dellbrook Ave, West of Twin Peaks, 94131 | over-budget — different unit/number from the already-rejected 41 Dellbrook Ave ($7,850, 2026-10-02) | $4,695 | 2026-10-31
-- 76 Clairview Ct, West Portal/Twin Peaks area, 94127 | over-budget | $4,500 | 2026-10-31
-- 170 Oak Park Drive, Forest Knolls, 94131 | over-budget | $5,995 | 2026-10-31
-- 2942 Franklin St (units 1 & 4), Russian Hill, 94109 | over-budget | $4,495-$4,795 | 2026-10-31
 - 422 Cole St Unit B, Cole Valley, 94117 | wrong-bed-count — Apartments.com confirms this unit is 2bd/1ba, not a 3BR | $4,250 | 2026-10-31
-- 1895 Page St, Panhandle/NOPA, 94117 | RESOLVED from the 2026-10-15 watch item — a price finally surfaced (USF off-campus housing) and it's over-budget | $5,995 | 2026-10-31
-- 10 Tucker Ave, San Francisco | over-budget | $5,500 | 2026-10-31
 
 ## Watch (added 2026-10-31)
 - 1288 Green St, Russian Hill/Polk Gulch, 94109 | insufficient-data — $3,995, top-floor 3bd/1ba split flat (Geebo-sourced); single-source only, no 2nd platform corroboration, no named landlord/PM found | $3,995 (single-source) | 2026-10-31
@@ -714,3 +700,16 @@
 
 ## Pruned (60-day, over-budget, 2026-12-29)
 - Removed 3 entries dated 2026-10-29, all plain over-budget verdicts, now 61 days old and past the 60-day retention window: 1100 Gough St (Carillon Tower), Cathedral Hill/Lower Pacific Heights ($4,495-$4,500); 425 39th Avenue, Outer Richmond ($4,950); 2401 32nd Ave, Parkside ($6,700). The same-dated below-market entries (23 Boardman Pl, 1538 Howard St) and the insufficient-data entry (135 Valencia St) are not plain over-budget verdicts and were left in place per the pruning rule. The 2026-10-30-dated entries (338 11th Ave #3, 3125 Noriega St, 516 Natoma St Unit 3 — insufficient-data; 3301 Mission St #301 — over-budget) are exactly 60 days old today, not yet past the threshold — left for next run.
+
+## Rejected (added 2026-12-30)
+- 1430 Stockton St, 94133 (North Beach/Chinatown border) | over-budget | $4,350, 3bd/2ba | 2026-12-30
+- 1817 California St Unit 1C, 94109 (Pacific Heights) | wrong-bed-count — building's own per-unit data shows Unit 1C is a 2bd/1ba, 779sqft unit (listed among the building's 2-bedrooms at $4,200), not the 3BR an earlier aggregated snippet implied | $4,200 (wrong bed count) | 2026-12-30
+
+## Pruned (60-day, over-budget, 2026-12-30)
+- Removed 14 plain over-budget entries now past the 60-day retention window: 3301 Mission St #301, Bernal Heights/Mission border ($4,400, dated 2026-10-30, 61 days old — missed on 2026-12-29's pass, caught up today); and 13 entries dated 2026-10-31 (exactly 60 days old today): 198 Andover St ($4,500); 360 Baltimore Way ($4,800); 150 Cole St ($4,950); 643 Cole St ($5,245); 1465 Waller St ($7,700); 1345 Cole St ($6,500); 119 Downey St ($7,950); 305 Dellbrook Ave ($4,695); 76 Clairview Ct ($4,500); 170 Oak Park Drive ($5,995); 2942 Franklin St ($4,495-$4,795); 1895 Page St ($5,995); 10 Tucker Ave ($5,500). The same-dated 422 Cole St Unit B entry (wrong-bed-count verdict, not plain over-budget) was left in place per the pruning rule.
+
+## PM-site spot-check note (2026-12-30)
+- Leading SF, Mosser Companies, and Rental Source spot-checked (3 stalest non-dead rotation.md rows). Leading SF: unchanged "js-only" — zero indexed pages, only the same stale 1447 Lombard St ($3,700, 2021-dated) listing found anywhere. Mosser: unchanged "ok" — the tracked 945-947 Oak St Plan 2 unit ($4,295) confirmed unchanged via RentCafe/Zumper/Point2Homes/PadMapper syndication; no other Mosser 3BR SF listing at or under $4,300 found; Plan 3 at this building ($5,595) is actually 4bd/1ba per RentCafe/Zumper (a label/copy error on the building's own materials), not a 3BR candidate either way. Rental Source: unchanged "js-only" — therentalsource.com still zero-indexed, no attributable listing of any kind found. No in-budget inventory at any of the 3.
+
+## Discovery sweep note (2026-12-30)
+- Covered SOMA/Potrero Hill/Dogpatch/Mission Bay, Western Addition/NOPA/Hayes Valley/Japantown/Pacific Heights, Marina/Cow Hollow/Presidio Heights, Russian Hill/Nob Hill/Chinatown/North Beach/Tenderloin/Civic Center/FiDi, plus general aggregator queries (~15 searches). Zero genuinely new in-budget candidates — every address-confirmed lead cross-checked against this ledger turned out to be an existing watch/reject item: 3135 Laguna St (Marina, already watch-listed 2026-11-14, contact check already failed), 2622 Franklin St (Cow Hollow/Russian Hill border, already watch-listed 2026-11-14, price-conflicted), 646 Natoma St (already a sticky over-budget note-update reject), 516 Natoma St Unit 1 (already a below-market sticky reject), 23 Boardman Place Unit F (already a sticky below-market reject, 2026-10-29), 2590 3rd St Unit D (already a sticky below-market reject, 2026-11-07), 5800 3rd St (already tracked under other unit numbers at this building, all over-ceiling or watch items). 2 new rejects logged above (1430 Stockton St over-budget; 1817 California St Unit 1C wrong-bed-count). 1 thin insufficient-data lead (60 Leavenworth St, Civic Center — 3BR described, UN Plaza/Market St views, no price recoverable) was too thin to log as a distinct watch item and was dropped per the "don't pad the list" output rule.
